@@ -1,0 +1,361 @@
+{
+  "meta": {
+    "seriesName": "SAPMA",
+    "episodeNumber": 1,
+    "title": "08:14 Metrosuna Binme",
+    "format": "9:16",
+    "fps": 30,
+    "counterLabel": "SAPMA"
+  },
+  "storyMemory": {
+    "currentDay": 1,
+    "endingCounterValue": "%41",
+    "keyEventsSoFar": [
+      "Her sabah 07:42'de silinemeyen bir uyarı bildirimi geliyor.",
+      "İlk uyarı: 08:14 metrosuna binme. Karakter uyarıya uydu.",
+      "08:14 seferi o gün hiç kalkmamış göründü.",
+      "Kayıp yolcu listesinde karakterin kendi adı yazıyordu."
+    ],
+    "openMysteries": [
+      "Bildirimi kim gönderiyor ve neden silinmiyor?",
+      "Sapma yüzdesi tam olarak neyi ölçüyor?",
+      "Binmediği bir trenin kayıp listesinde adı neden var?"
+    ],
+    "nextEpisodeHook": "İkinci uyarı geliyor: bu kez uymamak da bir bedel istiyor."
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "beat": "hook_0_3s",
+      "chapter": "GÜN 1 | 07:42",
+      "sceneType": "CinematicLocationScene",
+      "sfx": "notification",
+      "counterValue": "%0",
+      "visualData": {
+        "location": "bedroom",
+        "timeOfDay": "morning",
+        "atmosphere": "screen_glow",
+        "cameraMove": "dramatic_push",
+        "characterPose": "sleeping",
+        "floatingUi": {
+          "type": "notification",
+          "title": "07:42",
+          "body": "08:14 METROSUNA BİNME."
+        }
+      },
+      "lines": [
+        {
+          "id": "l01",
+          "speaker": "protagonist",
+          "stylePrompt": "nefes nefese, yeni uyanmış",
+          "text": "Saat yedi kırk iki. Telefon kendi kendine açıldı."
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "beat": "hook_0_3s",
+      "chapter": "GÜN 1 | 07:42",
+      "sceneType": "PhoneChatScene",
+      "sfx": "glitch",
+      "counterValue": "%0",
+      "visualData": {
+        "location": "bedroom",
+        "timeOfDay": "morning",
+        "atmosphere": "screen_glow",
+        "cameraMove": "slow_zoom_in",
+        "characterPose": "holding_phone",
+        "messages": [
+          { "sender": "other", "text": "08:14 METROSUNA BİNME.", "time": "07:42" },
+          { "sender": "me", "text": "sen kimsin", "time": "07:42" },
+          { "sender": "other", "text": "Silinemez.", "time": "07:42" }
+        ]
+      },
+      "lines": [
+        {
+          "id": "l02",
+          "speaker": "protagonist",
+          "stylePrompt": "kısık, inanmaz",
+          "text": "Tek bir bildirim. Silinmiyor, uygulaması da yok."
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "beat": "bridge_3_8s",
+      "chapter": "GÜN 1 | 07:43",
+      "sceneType": "DataReportScene",
+      "sfx": "counter_up",
+      "counterValue": "%0",
+      "visualData": {
+        "location": "bedroom",
+        "timeOfDay": "morning",
+        "atmosphere": "none",
+        "cameraMove": "slow_zoom_out",
+        "characterPose": "holding_phone",
+        "headline": "SAPMA",
+        "stats": [
+          { "label": "Sapma", "value": "%0" },
+          { "label": "Uyarı", "value": "1" }
+        ],
+        "bullets": ["Kaynak bilinmiyor", "Bildirim silinemiyor"]
+      },
+      "lines": [
+        {
+          "id": "l03",
+          "speaker": "protagonist",
+          "stylePrompt": "düz, tedirgin",
+          "text": "Altında bir sayaç var. Sapma: yüzde sıfır."
+        }
+      ]
+    },
+    {
+      "id": "s04",
+      "beat": "bridge_3_8s",
+      "chapter": "GÜN 1 | 07:55",
+      "sceneType": "CinematicLocationScene",
+      "sfx": "heartbeat",
+      "counterValue": "%0",
+      "visualData": {
+        "location": "bedroom",
+        "timeOfDay": "morning",
+        "atmosphere": "dust_motes",
+        "cameraMove": "slow_zoom_in",
+        "characterPose": "sitting_bed",
+        "floatingUi": {
+          "type": "thought",
+          "body": "O metroya hiç binmedim."
+        }
+      },
+      "lines": [
+        {
+          "id": "l04",
+          "speaker": "protagonist",
+          "stylePrompt": "fısıltıya yakın",
+          "text": "O metroya hiç binmedim. Nereden biliyor?"
+        }
+      ]
+    },
+    {
+      "id": "s05",
+      "beat": "escalation",
+      "chapter": "GÜN 1 | 08:02",
+      "sceneType": "CinematicLocationScene",
+      "sfx": "none",
+      "counterValue": "%0",
+      "visualData": {
+        "location": "home_exterior",
+        "timeOfDay": "morning",
+        "atmosphere": "city_fog",
+        "cameraMove": "pan_right",
+        "characterPose": "standing"
+      },
+      "lines": [
+        {
+          "id": "l05",
+          "speaker": "protagonist",
+          "stylePrompt": "kararsız",
+          "text": "Yine de yürüdüm. Sadece bir sabah, dedim."
+        }
+      ]
+    },
+    {
+      "id": "s06",
+      "beat": "escalation",
+      "chapter": "GÜN 1 | 08:11",
+      "sceneType": "CinematicLocationScene",
+      "sfx": "counter_up",
+      "counterValue": "%3",
+      "visualData": {
+        "location": "street",
+        "timeOfDay": "morning",
+        "atmosphere": "city_fog",
+        "cameraMove": "pan_left",
+        "characterPose": "walking",
+        "floatingUi": {
+          "type": "stat",
+          "title": "SAPMA",
+          "body": "%3"
+        }
+      },
+      "lines": [
+        {
+          "id": "l06",
+          "speaker": "protagonist",
+          "stylePrompt": "yürürken, nefesli",
+          "text": "Durağı geçerken sayaç kıpırdadı. Yüzde üç."
+        }
+      ]
+    },
+    {
+      "id": "s07",
+      "beat": "escalation",
+      "chapter": "GÜN 1 | 08:14",
+      "sceneType": "CinematicLocationScene",
+      "sfx": "train_door",
+      "counterValue": "%3",
+      "visualData": {
+        "location": "transit_cafe",
+        "variant": "cafe",
+        "timeOfDay": "morning",
+        "atmosphere": "none",
+        "cameraMove": "static",
+        "characterPose": "sitting_desk"
+      },
+      "lines": [
+        {
+          "id": "l07",
+          "speaker": "protagonist",
+          "stylePrompt": "sakin ama gergin",
+          "text": "Kafede oturdum. Metro sekiz on dörtte geçti."
+        }
+      ]
+    },
+    {
+      "id": "s08",
+      "beat": "escalation",
+      "chapter": "GÜN 1 | 09:30",
+      "sceneType": "CinematicLocationScene",
+      "sfx": "counter_up",
+      "counterValue": "%11",
+      "visualData": {
+        "location": "office",
+        "timeOfDay": "day",
+        "atmosphere": "screen_glow",
+        "cameraMove": "slow_zoom_in",
+        "characterPose": "sitting_desk",
+        "floatingUi": {
+          "type": "notification",
+          "title": "Takvim",
+          "body": "Toplantı iptal edildi."
+        }
+      },
+      "lines": [
+        {
+          "id": "l08",
+          "speaker": "protagonist",
+          "stylePrompt": "şaşkın",
+          "text": "Ofise kimse gelmedi. Toplantı iptal olmuş."
+        }
+      ]
+    },
+    {
+      "id": "s09",
+      "beat": "escalation",
+      "chapter": "GÜN 1 | 09:31",
+      "sceneType": "DataReportScene",
+      "sfx": "counter_up",
+      "counterValue": "%11",
+      "visualData": {
+        "location": "office",
+        "timeOfDay": "day",
+        "atmosphere": "none",
+        "cameraMove": "static",
+        "characterPose": "sitting_desk",
+        "headline": "SAPMA ARTIYOR",
+        "stats": [
+          { "label": "Sapma", "value": "%11" },
+          { "label": "Etkilenen", "value": "1.400" }
+        ],
+        "bullets": ["Sebep: tek bir binilmeyen tren"]
+      },
+      "lines": [
+        {
+          "id": "l09",
+          "speaker": "protagonist",
+          "stylePrompt": "düz, ürkmüş",
+          "text": "Sapma yüzde on bir. Sebebi bendim."
+        }
+      ]
+    },
+    {
+      "id": "s10",
+      "beat": "twist",
+      "chapter": "GÜN 1 | 19:40",
+      "sceneType": "CinematicLocationScene",
+      "sfx": "glitch",
+      "counterValue": "%41",
+      "visualData": {
+        "location": "city_skyline",
+        "timeOfDay": "sunset",
+        "atmosphere": "city_fog",
+        "cameraMove": "dramatic_push",
+        "characterPose": "shocked",
+        "floatingUi": {
+          "type": "notification",
+          "title": "SON DAKİKA",
+          "body": "08:14 seferi bugün hiç kalkmadı."
+        }
+      },
+      "lines": [
+        {
+          "id": "l10",
+          "speaker": "protagonist",
+          "stylePrompt": "donuk, inanamayan",
+          "text": "Akşam haberlerde: sekiz on dört seferi hiç kalkmamış."
+        }
+      ]
+    },
+    {
+      "id": "s11",
+      "beat": "twist",
+      "chapter": "GÜN 1 | 19:41",
+      "sceneType": "PhoneChatScene",
+      "sfx": "notification",
+      "counterValue": "%41",
+      "visualData": {
+        "location": "street",
+        "timeOfDay": "night",
+        "atmosphere": "rain",
+        "cameraMove": "slow_zoom_in",
+        "characterPose": "shocked",
+        "messages": [
+          { "sender": "other", "text": "KAYIP YOLCU LİSTESİ", "time": "19:41" },
+          { "sender": "other", "text": "1. ... (sen)", "time": "19:41" }
+        ]
+      },
+      "lines": [
+        {
+          "id": "l11",
+          "speaker": "protagonist",
+          "stylePrompt": "kırılgan",
+          "text": "Kayıp yolcu listesinde tek isim vardı. Benimki."
+        }
+      ]
+    },
+    {
+      "id": "s12",
+      "beat": "cliffhanger",
+      "chapter": "GÜN 2 | 07:41",
+      "sceneType": "CinematicLocationScene",
+      "sfx": "notification",
+      "counterValue": "%41",
+      "visualData": {
+        "location": "bedroom",
+        "timeOfDay": "night",
+        "atmosphere": "screen_glow",
+        "cameraMove": "slow_zoom_out",
+        "characterPose": "sitting_bed",
+        "floatingUi": {
+          "type": "notification",
+          "title": "07:41",
+          "body": "Yeni uyarı hazırlanıyor..."
+        }
+      },
+      "lines": [
+        {
+          "id": "l12",
+          "speaker": "protagonist",
+          "stylePrompt": "alçak, kararlı",
+          "text": "Yarın yedi kırk ikide ikinci uyarı gelecek."
+        },
+        {
+          "id": "l13",
+          "speaker": "protagonist",
+          "stylePrompt": "doğrudan izleyiciye",
+          "text": "Uyayım mı, karşı mı koyayım? A yaz ya da B."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,719 @@
+{
+  "title": "GECİKME #1 — Bir Saniye Geride",
+  "slug": "geci̇kme-1",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "voiceModelId": "eleven_v3",
+  "speakers": [
+    {
+      "id": "protagonist",
+      "name": "Ben",
+      "voiceId": "6lyzNsM2e0qlPBVWEbqF",
+      "tone": "neutral"
+    },
+    {
+      "id": "system",
+      "name": "GECİKME",
+      "voiceId": "LvFxTamtOiqhqMaPwk9Z",
+      "tone": "ai"
+    }
+  ],
+  "hud": {
+    "enabled": true,
+    "counter": {
+      "label": "SENKRON",
+      "initialValue": 96,
+      "prefix": "%",
+      "tone": "warning"
+    },
+    "events": [
+      {
+        "afterLine": "line_005",
+        "value": 95,
+        "tone": "warning",
+        "sfx": "counter-down.wav",
+        "note": "-1"
+      },
+      {
+        "afterLine": "line_007",
+        "value": 94,
+        "tone": "warning",
+        "sfx": "counter-down.wav",
+        "note": "-1"
+      },
+      {
+        "afterLine": "line_008",
+        "value": 93,
+        "tone": "warning",
+        "sfx": "counter-down.wav",
+        "note": "-1"
+      },
+      {
+        "afterLine": "line_009",
+        "value": 92,
+        "tone": "warning",
+        "sfx": "counter-down.wav",
+        "note": "-1"
+      },
+      {
+        "afterLine": "line_010",
+        "value": 91,
+        "tone": "warning",
+        "sfx": "counter-down.wav",
+        "note": "-1"
+      },
+      {
+        "afterLine": "line_013",
+        "value": 89,
+        "tone": "warning",
+        "sfx": "counter-down.wav",
+        "note": "-2"
+      }
+    ]
+  },
+  "subtitles": {
+    "enabled": true,
+    "maxCharsPerChunk": 42
+  },
+  "scenes": [
+    {
+      "id": "sc_01",
+      "leadInFrames": 1,
+      "breathFrames": 1,
+      "dayLabel": "GÜN 01 | 07:40",
+      "lines": [
+        {
+          "id": "line_001",
+          "speaker": "protagonist",
+          "text": "Aynadaki gülüşüm bir saniye geç geldi.",
+          "stylePrompt": "şaşkın, nefesi kesilmiş, hızlı",
+          "sfx": "glitch.wav",
+          "padAfterFrames": 1
+        }
+      ],
+      "location": "Bedroom",
+      "timeOfDay": "morning",
+      "atmosphere": "dust_motes",
+      "cameraMove": "dramatic_push",
+      "characterPose": "shocked",
+      "sceneType": "CinematicLocationScene",
+      "character": {
+        "skin": "#E8C4A2",
+        "hair": "#1F2937",
+        "shirt": "#8B5CF6",
+        "mood": "tense",
+        "glasses": false,
+        "offsetX": 0,
+        "scale": 1,
+        "pose": "shocked"
+      },
+      "characterOpacity": 1,
+      "speakerId": "protagonist"
+    },
+    {
+      "id": "sc_02",
+      "leadInFrames": 2,
+      "breathFrames": 2,
+      "dayLabel": "GÜN 01 | 07:41",
+      "lines": [
+        {
+          "id": "line_002",
+          "speaker": "protagonist",
+          "text": "Elimi kaldırdım. Yansımam sonra kaldırdı.",
+          "stylePrompt": "tedirgin, alçak",
+          "sfx": "heartbeat.wav",
+          "padAfterFrames": 1
+        }
+      ],
+      "location": "Bedroom",
+      "timeOfDay": "morning",
+      "atmosphere": "none",
+      "cameraMove": "slow_zoom_in",
+      "characterPose": "standing",
+      "floatingUi": [
+        {
+          "kind": "notification",
+          "title": "AYNA",
+          "text": "Gecikme: bir saniye.",
+          "tone": "warning",
+          "afterLine": "line_002"
+        }
+      ],
+      "sceneType": "CinematicLocationScene",
+      "character": {
+        "skin": "#E8C4A2",
+        "hair": "#1F2937",
+        "shirt": "#8B5CF6",
+        "mood": "tense",
+        "glasses": false,
+        "offsetX": 0,
+        "scale": 1,
+        "pose": "standing"
+      },
+      "characterOpacity": 0.98,
+      "speakerId": "protagonist"
+    },
+    {
+      "id": "sc_03",
+      "leadInFrames": 2,
+      "breathFrames": 2,
+      "dayLabel": "GÜN 01 | 07:41",
+      "lines": [
+        {
+          "id": "sc_03_msg_01",
+          "speaker": "protagonist",
+          "text": "SENKRON: %96",
+          "side": "left",
+          "sfx": "notify.wav",
+          "silent": true,
+          "subtitle": false,
+          "typingFrames": 12
+        },
+        {
+          "id": "sc_03_msg_02",
+          "speaker": "protagonist",
+          "text": "Her gece düşecek.",
+          "side": "left",
+          "sfx": "notify.wav",
+          "silent": true,
+          "subtitle": false,
+          "typingFrames": 12
+        },
+        {
+          "id": "sc_03_msg_03",
+          "speaker": "protagonist",
+          "text": "kimsin sen",
+          "side": "right",
+          "silent": true,
+          "subtitle": false,
+          "typingFrames": 10
+        },
+        {
+          "id": "line_003",
+          "speaker": "protagonist",
+          "text": "Telefonum titredi. Senkron: yüzde doksan altı.",
+          "stylePrompt": "panik başlıyor, hızlı",
+          "bubble": false,
+          "padAfterFrames": 1
+        }
+      ],
+      "sceneType": "PhoneChatScene",
+      "device": "phone",
+      "contactName": "BİLİNMEYEN",
+      "contactStatus": "silinemez",
+      "mySpeaker": "protagonist",
+      "appName": "GECİKME"
+    },
+    {
+      "id": "sc_04",
+      "leadInFrames": 2,
+      "breathFrames": 2,
+      "dayLabel": "GÜN 01 | 07:42",
+      "lines": [
+        {
+          "id": "line_004",
+          "speaker": "protagonist",
+          "text": "Her gece düşecek. Sıfırda yansımam kopacak.",
+          "stylePrompt": "net, ürkmüş",
+          "sfx": "counter-down.wav",
+          "padAfterFrames": 1
+        }
+      ],
+      "sceneType": "DataReportScene",
+      "title": "SENKRON KURALI",
+      "subtitle": "GÜN 01 | 07:42",
+      "stats": [
+        {
+          "label": "Senkron",
+          "value": "%96",
+          "tone": "warning"
+        }
+      ],
+      "progress": {
+        "label": "SENKRON",
+        "percent": 96,
+        "tone": "warning"
+      },
+      "bullets": [
+        "Her gece düşer",
+        "%0: yansıma kopar"
+      ]
+    },
+    {
+      "id": "sc_05",
+      "leadInFrames": 2,
+      "breathFrames": 2,
+      "dayLabel": "GÜN 01 | 08:30",
+      "lines": [
+        {
+          "id": "line_005",
+          "speaker": "protagonist",
+          "text": "Kafede kahve istedim. Barista geç duydu.",
+          "stylePrompt": "şaşkın, doğal",
+          "sfx": "city-ambience.wav",
+          "padAfterFrames": 1
+        }
+      ],
+      "location": "TransitCafe",
+      "timeOfDay": "day",
+      "atmosphere": "none",
+      "cameraMove": "pan_right",
+      "characterPose": "standing",
+      "sceneType": "CinematicLocationScene",
+      "character": {
+        "skin": "#E8C4A2",
+        "hair": "#1F2937",
+        "shirt": "#8B5CF6",
+        "mood": "tense",
+        "glasses": false,
+        "offsetX": 0,
+        "scale": 1,
+        "pose": "standing"
+      },
+      "characterOpacity": 0.95,
+      "speakerId": "protagonist"
+    },
+    {
+      "id": "sc_06",
+      "leadInFrames": 2,
+      "breathFrames": 2,
+      "dayLabel": "GÜN 01 | 08:31",
+      "lines": [
+        {
+          "id": "line_006",
+          "speaker": "protagonist",
+          "text": "Sonra arkamdakine döndü.",
+          "stylePrompt": "inanmaz",
+          "padAfterFrames": 1
+        }
+      ],
+      "location": "TransitCafe",
+      "timeOfDay": "day",
+      "atmosphere": "dust_motes",
+      "cameraMove": "dramatic_push",
+      "characterPose": "shocked",
+      "floatingUi": [
+        {
+          "kind": "notification",
+          "title": "SENKRON",
+          "text": "Sıran atlandı.",
+          "tone": "accent",
+          "afterLine": "line_006"
+        }
+      ],
+      "sceneType": "CinematicLocationScene",
+      "character": {
+        "skin": "#E8C4A2",
+        "hair": "#1F2937",
+        "shirt": "#8B5CF6",
+        "mood": "tense",
+        "glasses": false,
+        "offsetX": 0,
+        "scale": 1,
+        "pose": "shocked"
+      },
+      "characterOpacity": 0.94,
+      "speakerId": "protagonist"
+    },
+    {
+      "id": "sc_07",
+      "leadInFrames": 2,
+      "breathFrames": 2,
+      "dayLabel": "GÜN 01 | 11:15",
+      "lines": [
+        {
+          "id": "line_007",
+          "speaker": "protagonist",
+          "text": "Ofiste en yakın arkadaşım omzuma çarptı.",
+          "stylePrompt": "sarsılmış, hızlı",
+          "sfx": "heartbeat.wav",
+          "padAfterFrames": 1
+        }
+      ],
+      "location": "Office",
+      "timeOfDay": "day",
+      "atmosphere": "none",
+      "cameraMove": "pan_left",
+      "characterPose": "walking",
+      "sceneType": "CinematicLocationScene",
+      "character": {
+        "skin": "#E8C4A2",
+        "hair": "#1F2937",
+        "shirt": "#8B5CF6",
+        "mood": "tense",
+        "glasses": false,
+        "offsetX": 0,
+        "scale": 1,
+        "pose": "walking"
+      },
+      "characterOpacity": 0.92,
+      "speakerId": "protagonist"
+    },
+    {
+      "id": "sc_08",
+      "leadInFrames": 2,
+      "breathFrames": 2,
+      "dayLabel": "GÜN 01 | 11:16",
+      "lines": [
+        {
+          "id": "line_008",
+          "speaker": "protagonist",
+          "text": "Dönüp bakmadı bile. Yüzde doksan üç.",
+          "stylePrompt": "kırılmış, kısık",
+          "sfx": "counter-down.wav",
+          "padAfterFrames": 1
+        }
+      ],
+      "location": "Office",
+      "timeOfDay": "day",
+      "atmosphere": "none",
+      "cameraMove": "slow_zoom_out",
+      "characterPose": "shocked",
+      "floatingUi": [
+        {
+          "kind": "notification",
+          "title": "SENKRON",
+          "text": "%93",
+          "tone": "warning",
+          "afterLine": "line_008"
+        }
+      ],
+      "sceneType": "CinematicLocationScene",
+      "character": {
+        "skin": "#E8C4A2",
+        "hair": "#1F2937",
+        "shirt": "#8B5CF6",
+        "mood": "tense",
+        "glasses": false,
+        "offsetX": 0,
+        "scale": 1,
+        "pose": "shocked"
+      },
+      "characterOpacity": 0.9,
+      "speakerId": "protagonist"
+    },
+    {
+      "id": "sc_09",
+      "leadInFrames": 2,
+      "breathFrames": 2,
+      "dayLabel": "GÜN 01 | 18:50",
+      "lines": [
+        {
+          "id": "line_009",
+          "speaker": "protagonist",
+          "text": "Gün batarken eve koştum.",
+          "stylePrompt": "nefes nefese",
+          "sfx": "automatic-door.wav",
+          "padAfterFrames": 1
+        }
+      ],
+      "location": "HomeExterior",
+      "timeOfDay": "sunset",
+      "atmosphere": "city_fog",
+      "cameraMove": "dramatic_push",
+      "characterPose": "walking",
+      "sceneType": "CinematicLocationScene",
+      "character": {
+        "skin": "#E8C4A2",
+        "hair": "#1F2937",
+        "shirt": "#8B5CF6",
+        "mood": "tense",
+        "glasses": false,
+        "offsetX": 0,
+        "scale": 1,
+        "pose": "walking"
+      },
+      "characterOpacity": 0.88,
+      "speakerId": "protagonist"
+    },
+    {
+      "id": "sc_10",
+      "leadInFrames": 2,
+      "breathFrames": 2,
+      "dayLabel": "GÜN 01 | 18:55",
+      "lines": [
+        {
+          "id": "line_010",
+          "speaker": "protagonist",
+          "text": "Annemi görüntülü aradım. Yüzüme bakmadı.",
+          "stylePrompt": "yalvaran, gergin",
+          "sfx": "notify.wav",
+          "padAfterFrames": 1
+        }
+      ],
+      "location": "Bedroom",
+      "timeOfDay": "sunset",
+      "atmosphere": "screen_glow",
+      "cameraMove": "slow_zoom_in",
+      "characterPose": "holding_phone",
+      "sceneType": "CinematicLocationScene",
+      "character": {
+        "skin": "#E8C4A2",
+        "hair": "#1F2937",
+        "shirt": "#8B5CF6",
+        "mood": "tense",
+        "glasses": false,
+        "offsetX": 0,
+        "scale": 1,
+        "pose": "holding_phone"
+      },
+      "characterOpacity": 0.86,
+      "speakerId": "protagonist"
+    },
+    {
+      "id": "sc_11",
+      "leadInFrames": 2,
+      "breathFrames": 2,
+      "dayLabel": "GÜN 01 | 18:56",
+      "lines": [
+        {
+          "id": "sc_11_msg_01",
+          "speaker": "protagonist",
+          "text": "Anne, bana bak.",
+          "side": "right",
+          "sfx": "phone-hangup.wav",
+          "silent": true,
+          "subtitle": false,
+          "typingFrames": 10
+        },
+        {
+          "id": "sc_11_msg_02",
+          "speaker": "protagonist",
+          "text": "Yanlış numara galiba.",
+          "side": "left",
+          "sfx": "notify.wav",
+          "silent": true,
+          "subtitle": false,
+          "typingFrames": 12
+        },
+        {
+          "id": "sc_11_msg_03",
+          "speaker": "protagonist",
+          "text": "Arama sonlandırıldı",
+          "side": "left",
+          "sfx": "notify.wav",
+          "silent": true,
+          "subtitle": false,
+          "typingFrames": 12
+        },
+        {
+          "id": "line_011",
+          "speaker": "protagonist",
+          "text": "Yanlış numara galiba, dedi. Ve kapattı.",
+          "stylePrompt": "boğazı düğümlü",
+          "bubble": false,
+          "padAfterFrames": 1
+        }
+      ],
+      "sceneType": "PhoneChatScene",
+      "device": "phone",
+      "contactName": "BİLİNMEYEN",
+      "contactStatus": "silinemez",
+      "mySpeaker": "protagonist",
+      "appName": "GECİKME"
+    },
+    {
+      "id": "sc_12",
+      "leadInFrames": 2,
+      "breathFrames": 2,
+      "dayLabel": "GÜN 01 | 18:57",
+      "lines": [
+        {
+          "id": "line_012",
+          "speaker": "protagonist",
+          "text": "Kameraya baktım. Kenarlarım siliniyordu.",
+          "stylePrompt": "dehşet içinde, fısıltıya yakın",
+          "sfx": "glitch.wav",
+          "padAfterFrames": 1
+        }
+      ],
+      "location": "Bedroom",
+      "timeOfDay": "sunset",
+      "atmosphere": "screen_glow",
+      "cameraMove": "dramatic_push",
+      "characterPose": "shocked",
+      "floatingUi": [
+        {
+          "kind": "notification",
+          "title": "KAMERA",
+          "text": "Kenarlar algılanamıyor.",
+          "tone": "warning",
+          "afterLine": "line_012"
+        }
+      ],
+      "sceneType": "CinematicLocationScene",
+      "character": {
+        "skin": "#E8C4A2",
+        "hair": "#1F2937",
+        "shirt": "#8B5CF6",
+        "mood": "tense",
+        "glasses": false,
+        "offsetX": 0,
+        "scale": 1,
+        "pose": "shocked"
+      },
+      "characterOpacity": 0.82,
+      "speakerId": "protagonist"
+    },
+    {
+      "id": "sc_13",
+      "leadInFrames": 2,
+      "breathFrames": 4,
+      "dayLabel": "GÜN 01 | 23:59",
+      "lines": [
+        {
+          "id": "line_013",
+          "speaker": "protagonist",
+          "text": "Gece yarısı. Senkron: yüzde seksen dokuz.",
+          "stylePrompt": "donuk, ağır",
+          "sfx": "counter-down.wav",
+          "padAfterFrames": 1
+        }
+      ],
+      "sceneType": "DataReportScene",
+      "title": "GECE DÜŞÜŞÜ",
+      "subtitle": "GÜN 01 | 23:59",
+      "stats": [
+        {
+          "label": "Senkron",
+          "value": "%89",
+          "tone": "warning"
+        },
+        {
+          "label": "Toplam kayıp",
+          "value": "-7",
+          "tone": "warning"
+        }
+      ],
+      "progress": {
+        "label": "SENKRON",
+        "percent": 89,
+        "tone": "warning"
+      },
+      "bullets": [
+        "Sıfırda kimse seni hatırlamayacak"
+      ]
+    },
+    {
+      "id": "sc_14",
+      "leadInFrames": 2,
+      "breathFrames": 4,
+      "dayLabel": "GÜN 02 | 00:00",
+      "lines": [
+        {
+          "id": "line_014",
+          "speaker": "protagonist",
+          "text": "Sıfırda kimse seni hatırlamayacak.",
+          "stylePrompt": "ürpererek okuyor",
+          "sfx": "notify.wav",
+          "padAfterFrames": 1
+        }
+      ],
+      "location": "Bedroom",
+      "timeOfDay": "night",
+      "atmosphere": "screen_glow",
+      "cameraMove": "slow_zoom_in",
+      "characterPose": "holding_phone",
+      "floatingUi": [
+        {
+          "kind": "notification",
+          "title": "KURAL",
+          "text": "Sıfırda kimse seni hatırlamayacak.",
+          "tone": "warning",
+          "afterLine": "line_014"
+        }
+      ],
+      "sceneType": "CinematicLocationScene",
+      "character": {
+        "skin": "#E8C4A2",
+        "hair": "#1F2937",
+        "shirt": "#8B5CF6",
+        "mood": "tense",
+        "glasses": false,
+        "offsetX": 0,
+        "scale": 1,
+        "pose": "holding_phone"
+      },
+      "characterOpacity": 0.82,
+      "speakerId": "protagonist"
+    },
+    {
+      "id": "sc_15",
+      "leadInFrames": 2,
+      "breathFrames": 4,
+      "dayLabel": "GÜN 02 | 00:00",
+      "lines": [
+        {
+          "id": "line_015",
+          "speaker": "protagonist",
+          "text": "Yarın yüzde beş için bir yabancıya aynadaki sırrını anlat.",
+          "stylePrompt": "gergin, hızlı",
+          "sfx": "heartbeat.wav",
+          "padAfterFrames": 1
+        }
+      ],
+      "location": "CitySkyline",
+      "timeOfDay": "night",
+      "atmosphere": "city_fog",
+      "cameraMove": "pan_right",
+      "characterPose": "standing",
+      "floatingUi": [
+        {
+          "kind": "notification",
+          "title": "GÖREV · GÜN 2",
+          "text": "+%5: Bir yabancıya aynadaki sırrını anlat.",
+          "tone": "accent",
+          "afterLine": "line_015"
+        }
+      ],
+      "sceneType": "CinematicLocationScene",
+      "character": {
+        "skin": "#E8C4A2",
+        "hair": "#1F2937",
+        "shirt": "#8B5CF6",
+        "mood": "tense",
+        "glasses": false,
+        "offsetX": 0,
+        "scale": 1,
+        "pose": "standing"
+      },
+      "characterOpacity": 0.82,
+      "speakerId": "protagonist"
+    },
+    {
+      "id": "sc_16",
+      "leadInFrames": 2,
+      "breathFrames": 4,
+      "dayLabel": "GÜN 02 | 00:01",
+      "lines": [
+        {
+          "id": "line_016",
+          "speaker": "protagonist",
+          "text": "Aynanın yerinde olsan, önce kimi bekletirdin?",
+          "stylePrompt": "doğrudan izleyiciye, net",
+          "sfx": "glitch.wav",
+          "padAfterFrames": 1
+        }
+      ],
+      "location": "Street",
+      "timeOfDay": "night",
+      "atmosphere": "rain",
+      "cameraMove": "slow_zoom_out",
+      "characterPose": "standing",
+      "sceneType": "CinematicLocationScene",
+      "character": {
+        "skin": "#E8C4A2",
+        "hair": "#1F2937",
+        "shirt": "#8B5CF6",
+        "mood": "tense",
+        "glasses": false,
+        "offsetX": 0,
+        "scale": 1,
+        "pose": "standing"
+      },
+      "characterOpacity": 0.82,
+      "speakerId": "protagonist"
+    }
+  ]
+}

@@ -1,0 +1,539 @@
+{
+  "meta": {
+    "seriesName": "24 SAAT",
+    "episodeNumber": 2,
+    "title": "Kaybetmeye Çalışıyorum",
+    "format": "9:16",
+    "fps": 30,
+    "theme": "retro_analog",
+    "counterLabel": "KALAN",
+    "secondaryCounterLabel": "SÜRE",
+    "pacingScale": 0.3
+  },
+  "cast": {
+    "protagonist": {
+      "name": "Mert",
+      "silhouette": "slim",
+      "skinTone": "medium",
+      "hairStyle": "messy",
+      "hairColor": "#1F2937",
+      "outfit": "hoodie",
+      "outfitColor": "#2563EB",
+      "accessory": "none"
+    },
+    "dealer": {
+      "name": "Krupiye",
+      "silhouette": "tall",
+      "skinTone": "light",
+      "hairStyle": "short",
+      "hairColor": "#111827",
+      "outfit": "suit",
+      "outfitColor": "#0F172A",
+      "accessory": "none"
+    },
+    "stranger": {
+      "name": "Sokaktaki Adam",
+      "silhouette": "elderly",
+      "skinTone": "medium",
+      "hairStyle": "bald",
+      "hairColor": "#9CA3AF",
+      "outfit": "coat",
+      "outfitColor": "#4B5563",
+      "accessory": "scarf"
+    }
+  },
+  "storyMemory": {
+    "currentDay": 1,
+    "endingCounterValue": "$1,240,000",
+    "endingTimeLeft": "02:30:00",
+    "endingCharacterOpacity": 0.72,
+    "keyEventsSoFar": [
+      "Hesapta 1 milyon dolar belirdi ve 24 saatte harcanmazsa borç yazılacak",
+      "Emlakçı, galeri ve kuyumcu engelleriyle sadece 3.085 dolar harcayabildi",
+      "Kumarhanede rulet, poker ve slotlarda bilerek kaybetmeye çalıştı ama sürekli kazandı",
+      "Dilenciye para gönderemedi ve başkasına hediye alamadı; üçüncü şahıs işlemleri engellendi",
+      "Yeni ipucu geldi: Başkasına veremezsin ama biri senin için harcayabilir"
+    ],
+    "activeTask": "Kendi adına para harcayabilecek güvenilir birini bulmak",
+    "openMysteries": [
+      "Parayı kim yatırdı?",
+      "Kumarhanede imkânsız şekilde sürekli kazanmasına sistem mi müdahale ediyor?"
+    ],
+    "nextEpisodeHook": "Mert kartını uzatıyor; karşısındaki kişi 'Seni zaten bekliyordum' diyor."
+  },
+  "scenes": [
+    {
+      "id": "sc_01",
+      "beat": "hook_0_3s",
+      "chapter": "GÜN 01 | 00:46",
+      "sceneType": "CinematicLocationScene",
+      "sfx": "casino_ambience",
+      "counterValue": "$996,915",
+      "counterStatus": "red",
+      "timeLeft": "05:14:22",
+      "panicLevel": 0.4,
+      "visualData": {
+        "timeOfDay": "night",
+        "location": "casino",
+        "variant": "roulette",
+        "atmosphere": "neon_glow",
+        "cameraMove": "dramatic_push",
+        "characterOpacity": 0.82,
+        "characters": [
+          {
+            "castId": "protagonist",
+            "position": "left",
+            "facing": "right",
+            "pose": "pointing",
+            "expression": "angry"
+          },
+          {
+            "castId": "dealer",
+            "position": "right",
+            "facing": "left",
+            "pose": "standing",
+            "expression": "neutral"
+          }
+        ],
+        "floatingUi": {
+          "type": "price_tag",
+          "title": "BAHİS",
+          "body": "$150,000"
+        }
+      },
+      "lines": [
+        {
+          "id": "line_001",
+          "speaker": "protagonist",
+          "stylePrompt": "çaresiz, sinirli, hızlı",
+          "text": "Yüz elli bin dolar. Hepsi kırmızıya! Lütfen kaybet."
+        }
+      ]
+    },
+    {
+      "id": "sc_02",
+      "beat": "bridge_3_8s",
+      "chapter": "GÜN 01 | 01:10",
+      "sceneType": "CctvMonitorScene",
+      "sfx": "slot_machine",
+      "counterValue": "$1,146,915",
+      "counterStatus": "red",
+      "timeLeft": "04:50:00",
+      "panicLevel": 0.5,
+      "visualData": {
+        "timeOfDay": "night",
+        "location": "casino",
+        "variant": "roulette",
+        "characterOpacity": 0.82,
+        "characters": [
+          {
+            "castId": "protagonist",
+            "position": "left",
+            "facing": "right",
+            "pose": "standing",
+            "expression": "shocked"
+          },
+          {
+            "castId": "dealer",
+            "position": "right",
+            "facing": "left",
+            "pose": "standing",
+            "expression": "neutral"
+          }
+        ],
+        "cctvOverlay": {
+          "cameraCode": "CAM-07 | RULET MASASI",
+          "timestamp": "01:10:04",
+          "alertTag": "KAZANÇ TESPİT EDİLDİ +$150,000"
+        }
+      },
+      "lines": [
+        {
+          "id": "line_002",
+          "speaker": "protagonist",
+          "stylePrompt": "nefes nefese, inanamayan",
+          "text": "Gözlerimi kapattım. Top kırmızıda durdu."
+        },
+        {
+          "id": "line_003",
+          "speaker": "protagonist",
+          "stylePrompt": "panik, hızlı",
+          "text": "Hayır, hayır, hayır! Kazandım!"
+        }
+      ]
+    },
+    {
+      "id": "sc_03",
+      "beat": "escalation",
+      "chapter": "GÜN 01 | 02:20",
+      "sceneType": "ComicGridScene",
+      "sfx": "chips_stacking",
+      "counterValue": "$1,195,000",
+      "counterStatus": "red",
+      "timeLeft": "03:40:00",
+      "panicLevel": 0.6,
+      "visualData": {
+        "timeOfDay": "night",
+        "comicPanels": [
+          {
+            "location": "casino",
+            "variant": "poker",
+            "timeOfDay": "night",
+            "caption": "POKER — EN KÖTÜ EL",
+            "badge": "KAZANDIN",
+            "characters": [
+              {
+                "castId": "protagonist",
+                "position": "left",
+                "facing": "right",
+                "pose": "sitting",
+                "expression": "worried"
+              },
+              {
+                "castId": "dealer",
+                "position": "right",
+                "facing": "left",
+                "pose": "standing",
+                "expression": "neutral"
+              }
+            ]
+          },
+          {
+            "location": "casino",
+            "variant": "slots",
+            "timeOfDay": "night",
+            "caption": "SLOT x3",
+            "badge": "7-7-7",
+            "characters": [
+              {
+                "castId": "protagonist",
+                "position": "center",
+                "facing": "right",
+                "pose": "standing",
+                "expression": "shocked"
+              }
+            ]
+          },
+          {
+            "location": "casino",
+            "variant": "chips",
+            "timeOfDay": "night",
+            "caption": "FİŞ KULESİ",
+            "badge": "$1,195,000",
+            "characters": [
+              {
+                "castId": "protagonist",
+                "position": "center",
+                "facing": "right",
+                "pose": "standing",
+                "expression": "tired"
+              }
+            ]
+          }
+        ]
+      },
+      "lines": [
+        {
+          "id": "line_004",
+          "speaker": "protagonist",
+          "stylePrompt": "hızlı montaj tonu",
+          "text": "Pokerde en kötü eli oynadım. Rakip blöf yaptı."
+        },
+        {
+          "id": "line_005",
+          "speaker": "protagonist",
+          "stylePrompt": "sinirli, hızlı",
+          "text": "Slotta üç kez jackpot."
+        },
+        {
+          "id": "line_006",
+          "speaker": "protagonist",
+          "stylePrompt": "bıkkın",
+          "text": "Fişleri devirdim. Yine büyüdüler."
+        }
+      ]
+    },
+    {
+      "id": "sc_04",
+      "beat": "escalation",
+      "chapter": "GÜN 01 | 02:55",
+      "sceneType": "PureStoryScene",
+      "sfx": "heartbeat",
+      "counterValue": "$1,240,000",
+      "counterStatus": "red",
+      "timeLeft": "03:15:00",
+      "panicLevel": 0.65,
+      "visualData": {
+        "timeOfDay": "night",
+        "location": "casino",
+        "variant": "roulette",
+        "atmosphere": "neon_glow",
+        "cameraMove": "slow_zoom_in",
+        "characterOpacity": 0.8,
+        "characters": [
+          {
+            "castId": "protagonist",
+            "position": "left",
+            "facing": "right",
+            "pose": "pointing",
+            "expression": "angry"
+          },
+          {
+            "castId": "dealer",
+            "position": "right",
+            "facing": "left",
+            "pose": "standing",
+            "expression": "smirk"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "id": "line_007",
+          "speaker": "protagonist",
+          "stylePrompt": "bağırarak, çaresiz",
+          "text": "Nasıl kaybederim, söyle!"
+        },
+        {
+          "id": "line_008",
+          "speaker": "dealer",
+          "stylePrompt": "buz gibi, alçak, ağır",
+          "text": "Bu masada herkes kazanmak ister bayım."
+        }
+      ]
+    },
+    {
+      "id": "sc_05",
+      "beat": "escalation",
+      "chapter": "GÜN 01 | 03:05",
+      "sceneType": "PureStoryScene",
+      "sfx": "city_ambience",
+      "counterValue": "$1,240,000",
+      "counterStatus": "red",
+      "timeLeft": "03:05:00",
+      "panicLevel": 0.7,
+      "visualData": {
+        "timeOfDay": "night",
+        "location": "street",
+        "atmosphere": "city_fog",
+        "cameraMove": "slow_zoom_out",
+        "characterOpacity": 0.78,
+        "characters": [
+          {
+            "castId": "protagonist",
+            "position": "center",
+            "facing": "right",
+            "pose": "walking",
+            "expression": "tired"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "id": "line_009",
+          "speaker": "protagonist",
+          "stylePrompt": "yorgun, kırılmış",
+          "text": "Saat gecenin üçü. Kaybetmeye çalışıyorum ama para artıyor."
+        }
+      ]
+    },
+    {
+      "id": "sc_06",
+      "beat": "twist",
+      "chapter": "GÜN 01 | 03:12",
+      "sceneType": "CinematicLocationScene",
+      "sfx": "none",
+      "counterValue": "$1,240,000",
+      "counterStatus": "red",
+      "timeLeft": "02:55:00",
+      "panicLevel": 0.75,
+      "visualData": {
+        "timeOfDay": "night",
+        "location": "street",
+        "atmosphere": "city_fog",
+        "cameraMove": "pan_right",
+        "characterOpacity": 0.76,
+        "characters": [
+          {
+            "castId": "protagonist",
+            "position": "left",
+            "facing": "right",
+            "pose": "holding_object",
+            "expression": "worried"
+          },
+          {
+            "castId": "stranger",
+            "position": "right",
+            "facing": "left",
+            "pose": "sitting",
+            "expression": "tired"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "id": "line_010",
+          "speaker": "protagonist",
+          "stylePrompt": "umutlanan, hızlı",
+          "text": "Amca, hesabını söyle. Sana bin dolar gönderiyorum."
+        },
+        {
+          "id": "line_016",
+          "speaker": "stranger",
+          "stylePrompt": "yorgun, şüpheli, yaşlı",
+          "text": "Bana kimse bir şey veremez evlat."
+        }
+      ]
+    },
+    {
+      "id": "sc_07",
+      "beat": "twist",
+      "chapter": "GÜN 01 | 03:14",
+      "sceneType": "PhoneChatScene",
+      "sfx": "notification",
+      "counterValue": "$1,240,000",
+      "counterStatus": "red",
+      "timeLeft": "02:50:00",
+      "panicLevel": 0.8,
+      "visualData": {
+        "timeOfDay": "night",
+        "uiStyle": "bank_app",
+        "contactName": "Hesabım",
+        "contactStatus": "Kullanılabilir bakiye",
+        "amount": "$1,240,000",
+        "messages": [
+          {
+            "sender": "other",
+            "text": "Transfer -$1,000 donduruldu"
+          },
+          {
+            "sender": "other",
+            "text": "Bu işlem gerçekleştirilemez."
+          }
+        ]
+      },
+      "lines": [
+        {
+          "id": "line_011",
+          "speaker": "protagonist",
+          "stylePrompt": "gergin, donuk",
+          "text": "Ekran dondu. İşlem reddedildi."
+        }
+      ]
+    },
+    {
+      "id": "sc_08",
+      "beat": "twist",
+      "chapter": "GÜN 01 | 03:25",
+      "sceneType": "ArtifactFocusScene",
+      "sfx": "card_declined",
+      "counterValue": "$1,240,000",
+      "counterStatus": "red",
+      "timeLeft": "02:40:00",
+      "panicLevel": 0.85,
+      "visualData": {
+        "timeOfDay": "night",
+        "surface": "hand",
+        "characterOpacity": 0.72,
+        "artifact": {
+          "variant": "receipt_bill",
+          "header": "POS İŞLEM FİŞİ",
+          "lines": [
+            "TUTAR: $1,000",
+            "ALICI: 3. ŞAHIS",
+            "ÜÇÜNCÜ ŞAHIS İŞLEMİ",
+            "REDDEDİLDİ"
+          ],
+          "highlightText": "REDDEDİLDİ"
+        }
+      },
+      "lines": [
+        {
+          "id": "line_012",
+          "speaker": "protagonist",
+          "stylePrompt": "sesi titreyen",
+          "text": "Ona hediye almayı denedim. Kasa onu da reddetti."
+        }
+      ]
+    },
+    {
+      "id": "sc_09",
+      "beat": "cliffhanger",
+      "chapter": "GÜN 01 | 03:30",
+      "sceneType": "DataReportScene",
+      "sfx": "counter_down",
+      "counterValue": "$1,240,000",
+      "counterStatus": "red",
+      "timeLeft": "02:30:00",
+      "panicLevel": 0.9,
+      "visualData": {
+        "timeOfDay": "night",
+        "headline": "YENİ İPUCU",
+        "stats": [
+          {
+            "label": "Kalan",
+            "value": "$1,240,000"
+          },
+          {
+            "label": "Süre",
+            "value": "02:30:00"
+          }
+        ],
+        "bullets": [
+          "Başkasına veremezsin",
+          "Başkası için harcayamazsın",
+          "Ama biri SENİN İÇİN harcayabilir"
+        ]
+      },
+      "lines": [
+        {
+          "id": "line_013",
+          "speaker": "protagonist",
+          "stylePrompt": "yavaş, fark ederek",
+          "text": "Parayı başkasına veremezsin. Başkası için harcayamazsın."
+        },
+        {
+          "id": "line_014",
+          "speaker": "protagonist",
+          "stylePrompt": "ürpererek",
+          "text": "Ama birisi senin için harcayabilir."
+        }
+      ]
+    },
+    {
+      "id": "sc_10",
+      "beat": "cliffhanger",
+      "chapter": "GÜN 01 | 03:31",
+      "sceneType": "CinematicLocationScene",
+      "sfx": "glitch",
+      "counterValue": "$1,240,000",
+      "counterStatus": "red",
+      "timeLeft": "02:29:40",
+      "panicLevel": 0.95,
+      "visualData": {
+        "timeOfDay": "night",
+        "location": "city_skyline",
+        "atmosphere": "city_fog",
+        "cameraMove": "dramatic_push",
+        "characterOpacity": 0.72,
+        "characters": [
+          {
+            "castId": "protagonist",
+            "position": "center",
+            "facing": "right",
+            "pose": "standing",
+            "expression": "worried"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "id": "line_015",
+          "speaker": "protagonist",
+          "stylePrompt": "doğrudan izleyiciye, keskin",
+          "text": "Ama güvenebileceğin biri var mı? Sen kime verirdin?"
+        }
+      ]
+    }
+  ]
+}

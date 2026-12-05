@@ -1,0 +1,7 @@
+node_modules
+out
+.env
+public/audio/*.mp3
+!public/audio/.gitkeep
+.DS_Store
+public/audio/**/*.mp3

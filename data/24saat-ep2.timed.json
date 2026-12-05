@@ -1,0 +1,865 @@
+{
+  "title": "24 SAAT #2 — Kaybetmeye Çalışıyorum",
+  "slug": "24-saat-2",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "voiceModelId": "eleven_v3",
+  "speakers": [
+    {
+      "id": "dealer",
+      "name": "Krupiye",
+      "voiceId": "vVqDqoxa4ht6QEBdFQqM",
+      "tone": "neutral"
+    },
+    {
+      "id": "stranger",
+      "name": "Sokaktaki Adam",
+      "voiceId": "MPCKIZ3HOivhhSU4qHhg",
+      "tone": "neutral"
+    },
+    {
+      "id": "protagonist",
+      "name": "Mert",
+      "voiceId": "6lyzNsM2e0qlPBVWEbqF",
+      "tone": "neutral"
+    },
+    {
+      "id": "system",
+      "name": "24 SAAT",
+      "voiceId": "LvFxTamtOiqhqMaPwk9Z",
+      "tone": "ai"
+    }
+  ],
+  "meta": {
+    "theme": "retro_analog"
+  },
+  "hud": {
+    "enabled": true,
+    "dual": {
+      "primaryLabel": "KALAN",
+      "secondaryLabel": "SÜRE"
+    },
+    "events": []
+  },
+  "subtitles": {
+    "enabled": true,
+    "maxCharsPerChunk": 42
+  },
+  "scenes": [
+    {
+      "counterValue": "$996,915",
+      "counterStatus": "red",
+      "timeLeft": "05:14:22",
+      "panicLevel": 0.4,
+      "id": "sc_01",
+      "leadInFrames": 1,
+      "breathFrames": 8,
+      "dayLabel": "GÜN 01 | 00:46",
+      "lines": [
+        {
+          "id": "line_001",
+          "speaker": "protagonist",
+          "text": "Yüz elli bin dolar. Hepsi kırmızıya! Lütfen kaybet.",
+          "stylePrompt": "çaresiz, sinirli, hızlı",
+          "sfx": "casino-ambience.wav",
+          "padAfterFrames": 1,
+          "audioSrc": "audio/24-saat-2/line_001.mp3",
+          "speechInFrames": 96,
+          "durationInFrames": 97,
+          "startFrame": 1,
+          "absoluteStartFrame": 1
+        }
+      ],
+      "location": "Casino",
+      "locationVariant": "roulette",
+      "timeOfDay": "night",
+      "atmosphere": "neon_glow",
+      "cameraMove": "dramatic_push",
+      "characterPose": "standing",
+      "floatingUi": [
+        {
+          "kind": "stat",
+          "title": "BAHİS",
+          "text": "$150,000",
+          "x": 50,
+          "y": 17,
+          "tone": "accent",
+          "afterLine": "line_001"
+        }
+      ],
+      "sceneType": "CinematicLocationScene",
+      "character": {
+        "skin": "#E8C4A2",
+        "hair": "#1F2937",
+        "shirt": "#8B5CF6",
+        "mood": "tense",
+        "glasses": false,
+        "offsetX": 0,
+        "scale": 1,
+        "pose": "standing"
+      },
+      "characterOpacity": 0.82,
+      "characters": [
+        {
+          "config": {
+            "id": "protagonist",
+            "name": "Mert",
+            "silhouette": "slim",
+            "skinTone": "medium",
+            "hairStyle": "messy",
+            "hairColor": "#1F2937",
+            "outfit": "hoodie",
+            "outfitColor": "#2563EB",
+            "accessory": "none",
+            "expression": "neutral",
+            "pose": "standing"
+          },
+          "position": "left",
+          "facing": "right",
+          "expression": "angry",
+          "pose": "pointing",
+          "opacity": 0.82
+        },
+        {
+          "config": {
+            "id": "dealer",
+            "name": "Krupiye",
+            "silhouette": "tall",
+            "skinTone": "light",
+            "hairStyle": "short",
+            "hairColor": "#111827",
+            "outfit": "suit",
+            "outfitColor": "#0F172A",
+            "accessory": "none",
+            "expression": "neutral",
+            "pose": "standing"
+          },
+          "position": "right",
+          "facing": "left",
+          "expression": "neutral",
+          "pose": "standing"
+        }
+      ],
+      "startFrame": 0,
+      "durationInFrames": 106
+    },
+    {
+      "counterValue": "$1,146,915",
+      "counterStatus": "red",
+      "timeLeft": "04:50:00",
+      "panicLevel": 0.5,
+      "id": "sc_02",
+      "leadInFrames": 2,
+      "breathFrames": 8,
+      "dayLabel": "GÜN 01 | 01:10",
+      "lines": [
+        {
+          "id": "line_002",
+          "speaker": "protagonist",
+          "text": "Gözlerimi kapattım. Top kırmızıda durdu.",
+          "stylePrompt": "nefes nefese, inanamayan",
+          "sfx": "slot-machine.wav",
+          "padAfterFrames": 1,
+          "audioSrc": "audio/24-saat-2/line_002.mp3",
+          "speechInFrames": 94,
+          "durationInFrames": 95,
+          "startFrame": 2,
+          "absoluteStartFrame": 108
+        },
+        {
+          "id": "line_003",
+          "speaker": "protagonist",
+          "text": "Hayır, hayır, hayır! Kazandım!",
+          "stylePrompt": "panik, hızlı",
+          "padAfterFrames": 1,
+          "audioSrc": "audio/24-saat-2/line_003.mp3",
+          "speechInFrames": 60,
+          "durationInFrames": 61,
+          "startFrame": 97,
+          "absoluteStartFrame": 203
+        }
+      ],
+      "location": "Casino",
+      "locationVariant": "roulette",
+      "timeOfDay": "night",
+      "atmosphere": "none",
+      "cameraMove": "slow_zoom_in",
+      "characters": [
+        {
+          "config": {
+            "id": "protagonist",
+            "name": "Mert",
+            "silhouette": "slim",
+            "skinTone": "medium",
+            "hairStyle": "messy",
+            "hairColor": "#1F2937",
+            "outfit": "hoodie",
+            "outfitColor": "#2563EB",
+            "accessory": "none",
+            "expression": "neutral",
+            "pose": "standing"
+          },
+          "position": "left",
+          "facing": "right",
+          "expression": "shocked",
+          "pose": "standing",
+          "opacity": 0.82
+        },
+        {
+          "config": {
+            "id": "dealer",
+            "name": "Krupiye",
+            "silhouette": "tall",
+            "skinTone": "light",
+            "hairStyle": "short",
+            "hairColor": "#111827",
+            "outfit": "suit",
+            "outfitColor": "#0F172A",
+            "accessory": "none",
+            "expression": "neutral",
+            "pose": "standing"
+          },
+          "position": "right",
+          "facing": "left",
+          "expression": "neutral",
+          "pose": "standing"
+        }
+      ],
+      "sceneType": "CctvMonitorScene",
+      "mode": "security",
+      "cameraCode": "CAM-07 | RULET MASASI",
+      "startClock": "01:10:04",
+      "annotation": "KAZANÇ TESPİT EDİLDİ +$150,000",
+      "startFrame": 106,
+      "durationInFrames": 166
+    },
+    {
+      "counterValue": "$1,195,000",
+      "counterStatus": "red",
+      "timeLeft": "03:40:00",
+      "panicLevel": 0.6,
+      "id": "sc_03",
+      "leadInFrames": 2,
+      "breathFrames": 8,
+      "dayLabel": "GÜN 01 | 02:20",
+      "lines": [
+        {
+          "id": "line_004",
+          "speaker": "protagonist",
+          "text": "Pokerde en kötü eli oynadım. Rakip blöf yaptı.",
+          "stylePrompt": "hızlı montaj tonu",
+          "sfx": "chips-stacking.wav",
+          "padAfterFrames": 1,
+          "audioSrc": "audio/24-saat-2/line_004.mp3",
+          "speechInFrames": 82,
+          "durationInFrames": 83,
+          "startFrame": 2,
+          "absoluteStartFrame": 274
+        },
+        {
+          "id": "line_005",
+          "speaker": "protagonist",
+          "text": "Slotta üç kez jackpot.",
+          "stylePrompt": "sinirli, hızlı",
+          "padAfterFrames": 1,
+          "audioSrc": "audio/24-saat-2/line_005.mp3",
+          "speechInFrames": 58,
+          "durationInFrames": 59,
+          "startFrame": 85,
+          "absoluteStartFrame": 357
+        },
+        {
+          "id": "line_006",
+          "speaker": "protagonist",
+          "text": "Fişleri devirdim. Yine büyüdüler.",
+          "stylePrompt": "bıkkın",
+          "padAfterFrames": 1,
+          "audioSrc": "audio/24-saat-2/line_006.mp3",
+          "speechInFrames": 67,
+          "durationInFrames": 68,
+          "startFrame": 144,
+          "absoluteStartFrame": 416
+        }
+      ],
+      "timeOfDay": "night",
+      "sceneType": "ComicGridScene",
+      "panels": [
+        {
+          "location": "Casino",
+          "locationVariant": "poker",
+          "timeOfDay": "night",
+          "characters": [
+            {
+              "config": {
+                "id": "protagonist",
+                "name": "Mert",
+                "silhouette": "slim",
+                "skinTone": "medium",
+                "hairStyle": "messy",
+                "hairColor": "#1F2937",
+                "outfit": "hoodie",
+                "outfitColor": "#2563EB",
+                "accessory": "none",
+                "expression": "neutral",
+                "pose": "standing"
+              },
+              "position": "left",
+              "facing": "right",
+              "expression": "worried",
+              "pose": "sitting"
+            },
+            {
+              "config": {
+                "id": "dealer",
+                "name": "Krupiye",
+                "silhouette": "tall",
+                "skinTone": "light",
+                "hairStyle": "short",
+                "hairColor": "#111827",
+                "outfit": "suit",
+                "outfitColor": "#0F172A",
+                "accessory": "none",
+                "expression": "neutral",
+                "pose": "standing"
+              },
+              "position": "right",
+              "facing": "left",
+              "expression": "neutral",
+              "pose": "standing"
+            }
+          ],
+          "caption": "POKER — EN KÖTÜ EL",
+          "badge": "KAZANDIN"
+        },
+        {
+          "location": "Casino",
+          "locationVariant": "slots",
+          "timeOfDay": "night",
+          "characters": [
+            {
+              "config": {
+                "id": "protagonist",
+                "name": "Mert",
+                "silhouette": "slim",
+                "skinTone": "medium",
+                "hairStyle": "messy",
+                "hairColor": "#1F2937",
+                "outfit": "hoodie",
+                "outfitColor": "#2563EB",
+                "accessory": "none",
+                "expression": "neutral",
+                "pose": "standing"
+              },
+              "position": "center",
+              "facing": "right",
+              "expression": "shocked",
+              "pose": "standing"
+            }
+          ],
+          "caption": "SLOT x3",
+          "badge": "7-7-7"
+        },
+        {
+          "location": "Casino",
+          "locationVariant": "chips",
+          "timeOfDay": "night",
+          "characters": [
+            {
+              "config": {
+                "id": "protagonist",
+                "name": "Mert",
+                "silhouette": "slim",
+                "skinTone": "medium",
+                "hairStyle": "messy",
+                "hairColor": "#1F2937",
+                "outfit": "hoodie",
+                "outfitColor": "#2563EB",
+                "accessory": "none",
+                "expression": "neutral",
+                "pose": "standing"
+              },
+              "position": "center",
+              "facing": "right",
+              "expression": "tired",
+              "pose": "standing"
+            }
+          ],
+          "caption": "FİŞ KULESİ",
+          "badge": "$1,195,000"
+        }
+      ],
+      "startFrame": 272,
+      "durationInFrames": 220
+    },
+    {
+      "counterValue": "$1,240,000",
+      "counterStatus": "red",
+      "timeLeft": "03:15:00",
+      "panicLevel": 0.65,
+      "id": "sc_04",
+      "leadInFrames": 2,
+      "breathFrames": 8,
+      "dayLabel": "GÜN 01 | 02:55",
+      "lines": [
+        {
+          "id": "line_007",
+          "speaker": "protagonist",
+          "text": "Nasıl kaybederim, söyle!",
+          "stylePrompt": "bağırarak, çaresiz",
+          "sfx": "heartbeat.wav",
+          "padAfterFrames": 1,
+          "audioSrc": "audio/24-saat-2/line_007.mp3",
+          "speechInFrames": 77,
+          "durationInFrames": 78,
+          "startFrame": 2,
+          "absoluteStartFrame": 494
+        },
+        {
+          "id": "line_008",
+          "speaker": "dealer",
+          "text": "Bu masada herkes kazanmak ister bayım.",
+          "stylePrompt": "buz gibi, alçak, ağır",
+          "padAfterFrames": 1,
+          "audioSrc": "audio/24-saat-2/line_008.mp3",
+          "speechInFrames": 72,
+          "durationInFrames": 73,
+          "startFrame": 80,
+          "absoluteStartFrame": 572
+        }
+      ],
+      "location": "Casino",
+      "locationVariant": "roulette",
+      "timeOfDay": "night",
+      "atmosphere": "neon_glow",
+      "cameraMove": "slow_zoom_in",
+      "characters": [
+        {
+          "config": {
+            "id": "protagonist",
+            "name": "Mert",
+            "silhouette": "slim",
+            "skinTone": "medium",
+            "hairStyle": "messy",
+            "hairColor": "#1F2937",
+            "outfit": "hoodie",
+            "outfitColor": "#2563EB",
+            "accessory": "none",
+            "expression": "neutral",
+            "pose": "standing"
+          },
+          "position": "left",
+          "facing": "right",
+          "expression": "angry",
+          "pose": "pointing",
+          "opacity": 0.8
+        },
+        {
+          "config": {
+            "id": "dealer",
+            "name": "Krupiye",
+            "silhouette": "tall",
+            "skinTone": "light",
+            "hairStyle": "short",
+            "hairColor": "#111827",
+            "outfit": "suit",
+            "outfitColor": "#0F172A",
+            "accessory": "none",
+            "expression": "neutral",
+            "pose": "standing"
+          },
+          "position": "right",
+          "facing": "left",
+          "expression": "smirk",
+          "pose": "standing"
+        }
+      ],
+      "sceneType": "PureStoryScene",
+      "startFrame": 492,
+      "durationInFrames": 161
+    },
+    {
+      "counterValue": "$1,240,000",
+      "counterStatus": "red",
+      "timeLeft": "03:05:00",
+      "panicLevel": 0.7,
+      "id": "sc_05",
+      "leadInFrames": 2,
+      "breathFrames": 8,
+      "dayLabel": "GÜN 01 | 03:05",
+      "lines": [
+        {
+          "id": "line_009",
+          "speaker": "protagonist",
+          "text": "Saat gecenin üçü. Kaybetmeye çalışıyorum ama para artıyor.",
+          "stylePrompt": "yorgun, kırılmış",
+          "sfx": "city-ambience.wav",
+          "padAfterFrames": 1,
+          "audioSrc": "audio/24-saat-2/line_009.mp3",
+          "speechInFrames": 127,
+          "durationInFrames": 128,
+          "startFrame": 2,
+          "absoluteStartFrame": 655
+        }
+      ],
+      "location": "Street",
+      "timeOfDay": "night",
+      "atmosphere": "city_fog",
+      "cameraMove": "slow_zoom_out",
+      "characters": [
+        {
+          "config": {
+            "id": "protagonist",
+            "name": "Mert",
+            "silhouette": "slim",
+            "skinTone": "medium",
+            "hairStyle": "messy",
+            "hairColor": "#1F2937",
+            "outfit": "hoodie",
+            "outfitColor": "#2563EB",
+            "accessory": "none",
+            "expression": "neutral",
+            "pose": "standing"
+          },
+          "position": "center",
+          "facing": "right",
+          "expression": "tired",
+          "pose": "walking",
+          "opacity": 0.78
+        }
+      ],
+      "sceneType": "PureStoryScene",
+      "startFrame": 653,
+      "durationInFrames": 138
+    },
+    {
+      "counterValue": "$1,240,000",
+      "counterStatus": "red",
+      "timeLeft": "02:55:00",
+      "panicLevel": 0.75,
+      "id": "sc_06",
+      "leadInFrames": 2,
+      "breathFrames": 8,
+      "dayLabel": "GÜN 01 | 03:12",
+      "lines": [
+        {
+          "id": "line_010",
+          "speaker": "protagonist",
+          "text": "Amca, hesabını söyle. Sana bin dolar gönderiyorum.",
+          "stylePrompt": "umutlanan, hızlı",
+          "padAfterFrames": 1,
+          "audioSrc": "audio/24-saat-2/line_010.mp3",
+          "speechInFrames": 96,
+          "durationInFrames": 97,
+          "startFrame": 2,
+          "absoluteStartFrame": 793
+        },
+        {
+          "id": "line_016",
+          "speaker": "stranger",
+          "text": "Bana kimse bir şey veremez evlat.",
+          "stylePrompt": "yorgun, şüpheli, yaşlı",
+          "padAfterFrames": 1,
+          "audioSrc": "audio/24-saat-2/line_016.mp3",
+          "speechInFrames": 67,
+          "durationInFrames": 68,
+          "startFrame": 99,
+          "absoluteStartFrame": 890
+        }
+      ],
+      "location": "Street",
+      "timeOfDay": "night",
+      "atmosphere": "city_fog",
+      "cameraMove": "pan_right",
+      "characterPose": "standing",
+      "sceneType": "CinematicLocationScene",
+      "character": {
+        "skin": "#E8C4A2",
+        "hair": "#1F2937",
+        "shirt": "#8B5CF6",
+        "mood": "tense",
+        "glasses": false,
+        "offsetX": 0,
+        "scale": 1,
+        "pose": "standing"
+      },
+      "characterOpacity": 0.76,
+      "characters": [
+        {
+          "config": {
+            "id": "protagonist",
+            "name": "Mert",
+            "silhouette": "slim",
+            "skinTone": "medium",
+            "hairStyle": "messy",
+            "hairColor": "#1F2937",
+            "outfit": "hoodie",
+            "outfitColor": "#2563EB",
+            "accessory": "none",
+            "expression": "neutral",
+            "pose": "standing"
+          },
+          "position": "left",
+          "facing": "right",
+          "expression": "worried",
+          "pose": "holding_object",
+          "opacity": 0.76
+        },
+        {
+          "config": {
+            "id": "stranger",
+            "name": "Sokaktaki Adam",
+            "silhouette": "elderly",
+            "skinTone": "medium",
+            "hairStyle": "bald",
+            "hairColor": "#9CA3AF",
+            "outfit": "coat",
+            "outfitColor": "#4B5563",
+            "accessory": "scarf",
+            "expression": "neutral",
+            "pose": "standing"
+          },
+          "position": "right",
+          "facing": "left",
+          "expression": "tired",
+          "pose": "sitting"
+        }
+      ],
+      "startFrame": 791,
+      "durationInFrames": 175
+    },
+    {
+      "counterValue": "$1,240,000",
+      "counterStatus": "red",
+      "timeLeft": "02:50:00",
+      "panicLevel": 0.8,
+      "id": "sc_07",
+      "leadInFrames": 2,
+      "breathFrames": 8,
+      "dayLabel": "GÜN 01 | 03:14",
+      "lines": [
+        {
+          "id": "sc_07_msg_01",
+          "speaker": "protagonist",
+          "text": "Transfer -$1,000 donduruldu",
+          "side": "left",
+          "sfx": "notify.wav",
+          "silent": true,
+          "subtitle": false,
+          "typingFrames": 12,
+          "audioSrc": null,
+          "speechInFrames": 35,
+          "durationInFrames": 42,
+          "startFrame": 2,
+          "absoluteStartFrame": 968
+        },
+        {
+          "id": "sc_07_msg_02",
+          "speaker": "protagonist",
+          "text": "Bu işlem gerçekleştirilemez.",
+          "side": "left",
+          "sfx": "notify.wav",
+          "silent": true,
+          "subtitle": false,
+          "typingFrames": 12,
+          "audioSrc": null,
+          "speechInFrames": 35,
+          "durationInFrames": 42,
+          "startFrame": 44,
+          "absoluteStartFrame": 1010
+        },
+        {
+          "id": "line_011",
+          "speaker": "protagonist",
+          "text": "Ekran dondu. İşlem reddedildi.",
+          "stylePrompt": "gergin, donuk",
+          "bubble": false,
+          "padAfterFrames": 1,
+          "audioSrc": "audio/24-saat-2/line_011.mp3",
+          "speechInFrames": 65,
+          "durationInFrames": 66,
+          "startFrame": 86,
+          "absoluteStartFrame": 1052
+        }
+      ],
+      "sceneType": "PhoneChatScene",
+      "device": "phone",
+      "contactName": "Hesabım",
+      "contactStatus": "Kullanılabilir bakiye",
+      "uiStyle": "bank_app",
+      "amount": "$1,240,000",
+      "mySpeaker": "protagonist",
+      "appName": "24 SAAT",
+      "startFrame": 966,
+      "durationInFrames": 160
+    },
+    {
+      "counterValue": "$1,240,000",
+      "counterStatus": "red",
+      "timeLeft": "02:40:00",
+      "panicLevel": 0.85,
+      "id": "sc_08",
+      "leadInFrames": 2,
+      "breathFrames": 8,
+      "dayLabel": "GÜN 01 | 03:25",
+      "lines": [
+        {
+          "id": "line_012",
+          "speaker": "protagonist",
+          "text": "Ona hediye almayı denedim. Kasa onu da reddetti.",
+          "stylePrompt": "sesi titreyen",
+          "sfx": "card-declined.wav",
+          "padAfterFrames": 1,
+          "audioSrc": "audio/24-saat-2/line_012.mp3",
+          "speechInFrames": 86,
+          "durationInFrames": 87,
+          "startFrame": 2,
+          "absoluteStartFrame": 1128
+        }
+      ],
+      "timeOfDay": "night",
+      "sceneType": "ArtifactFocusScene",
+      "variant": "receipt_bill",
+      "surface": "hand",
+      "title": "POS İŞLEM FİŞİ",
+      "body": [
+        "TUTAR: $1,000",
+        "ALICI: 3. ŞAHIS",
+        "ÜÇÜNCÜ ŞAHIS İŞLEMİ",
+        "REDDEDİLDİ"
+      ],
+      "highlight": "REDDEDİLDİ",
+      "mark": "circle",
+      "startFrame": 1126,
+      "durationInFrames": 97
+    },
+    {
+      "counterValue": "$1,240,000",
+      "counterStatus": "red",
+      "timeLeft": "02:30:00",
+      "panicLevel": 0.9,
+      "id": "sc_09",
+      "leadInFrames": 2,
+      "breathFrames": 8,
+      "dayLabel": "GÜN 01 | 03:30",
+      "lines": [
+        {
+          "id": "line_013",
+          "speaker": "protagonist",
+          "text": "Parayı başkasına veremezsin. Başkası için harcayamazsın.",
+          "stylePrompt": "yavaş, fark ederek",
+          "sfx": "counter-down.wav",
+          "padAfterFrames": 1,
+          "audioSrc": "audio/24-saat-2/line_013.mp3",
+          "speechInFrames": 139,
+          "durationInFrames": 140,
+          "startFrame": 2,
+          "absoluteStartFrame": 1225
+        },
+        {
+          "id": "line_014",
+          "speaker": "protagonist",
+          "text": "Ama birisi senin için harcayabilir.",
+          "stylePrompt": "ürpererek",
+          "padAfterFrames": 1,
+          "audioSrc": "audio/24-saat-2/line_014.mp3",
+          "speechInFrames": 70,
+          "durationInFrames": 71,
+          "startFrame": 142,
+          "absoluteStartFrame": 1365
+        }
+      ],
+      "sceneType": "DataReportScene",
+      "title": "YENİ İPUCU",
+      "subtitle": "GÜN 01 | 03:30",
+      "stats": [
+        {
+          "label": "Kalan",
+          "value": "$1,240,000",
+          "tone": "accent"
+        },
+        {
+          "label": "Süre",
+          "value": "02:30:00",
+          "tone": "accent"
+        }
+      ],
+      "bullets": [
+        "Başkasına veremezsin",
+        "Başkası için harcayamazsın",
+        "Ama biri SENİN İÇİN harcayabilir"
+      ],
+      "startFrame": 1223,
+      "durationInFrames": 221
+    },
+    {
+      "counterValue": "$1,240,000",
+      "counterStatus": "red",
+      "timeLeft": "02:29:40",
+      "panicLevel": 0.95,
+      "id": "sc_10",
+      "leadInFrames": 2,
+      "breathFrames": 8,
+      "dayLabel": "GÜN 01 | 03:31",
+      "lines": [
+        {
+          "id": "line_015",
+          "speaker": "protagonist",
+          "text": "Ama güvenebileceğin biri var mı? Sen kime verirdin?",
+          "stylePrompt": "doğrudan izleyiciye, keskin",
+          "sfx": "glitch.wav",
+          "padAfterFrames": 1,
+          "audioSrc": "audio/24-saat-2/line_015.mp3",
+          "speechInFrames": 101,
+          "durationInFrames": 102,
+          "startFrame": 2,
+          "absoluteStartFrame": 1446
+        }
+      ],
+      "location": "CitySkyline",
+      "timeOfDay": "night",
+      "atmosphere": "city_fog",
+      "cameraMove": "dramatic_push",
+      "characterPose": "standing",
+      "sceneType": "CinematicLocationScene",
+      "character": {
+        "skin": "#E8C4A2",
+        "hair": "#1F2937",
+        "shirt": "#8B5CF6",
+        "mood": "tense",
+        "glasses": false,
+        "offsetX": 0,
+        "scale": 1,
+        "pose": "standing"
+      },
+      "characterOpacity": 0.72,
+      "characters": [
+        {
+          "config": {
+            "id": "protagonist",
+            "name": "Mert",
+            "silhouette": "slim",
+            "skinTone": "medium",
+            "hairStyle": "messy",
+            "hairColor": "#1F2937",
+            "outfit": "hoodie",
+            "outfitColor": "#2563EB",
+            "accessory": "none",
+            "expression": "neutral",
+            "pose": "standing"
+          },
+          "position": "center",
+          "facing": "right",
+          "expression": "worried",
+          "pose": "standing",
+          "opacity": 0.72
+        }
+      ],
+      "startFrame": 1444,
+      "durationInFrames": 112
+    }
+  ],
+  "totalDurationInFrames": 1556,
+  "builtAt": "2026-12-04T11:33:50.205Z",
+  "buildMode": "elevenlabs"
+}

@@ -1,0 +1,926 @@
+{
+  "title": "24 SAAT #1 — Hesapta Bir Milyon Var",
+  "slug": "24-saat-1",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "voiceModelId": "eleven_v3",
+  "speakers": [
+    {
+      "id": "realtor",
+      "name": "Emlakçı",
+      "voiceId": "vVqDqoxa4ht6QEBdFQqM",
+      "tone": "neutral"
+    },
+    {
+      "id": "jeweler",
+      "name": "Kuyumcu",
+      "voiceId": "MPCKIZ3HOivhhSU4qHhg",
+      "tone": "neutral"
+    },
+    {
+      "id": "barista",
+      "name": "Barista",
+      "voiceId": "NWc9YnQGIYYS3jEBQKN5",
+      "tone": "neutral"
+    },
+    {
+      "id": "protagonist",
+      "name": "Mert",
+      "voiceId": "6lyzNsM2e0qlPBVWEbqF",
+      "tone": "neutral"
+    },
+    {
+      "id": "system",
+      "name": "24 SAAT",
+      "voiceId": "LvFxTamtOiqhqMaPwk9Z",
+      "tone": "ai"
+    }
+  ],
+  "meta": {
+    "theme": "daylight_clean"
+  },
+  "hud": {
+    "enabled": true,
+    "dual": {
+      "primaryLabel": "KALAN",
+      "secondaryLabel": "SÜRE"
+    },
+    "events": []
+  },
+  "subtitles": {
+    "enabled": true,
+    "maxCharsPerChunk": 42
+  },
+  "scenes": [
+    {
+      "counterValue": "$1,000,000",
+      "counterStatus": "neutral",
+      "timeLeft": "23:59:59",
+      "panicLevel": 0,
+      "id": "sc_01",
+      "leadInFrames": 1,
+      "breathFrames": 8,
+      "dayLabel": "GÜN 01 | 06:00",
+      "lines": [
+        {
+          "id": "line_001",
+          "speaker": "protagonist",
+          "text": "Hesabımda bir milyon dolar var!",
+          "stylePrompt": "şaşkın, hızlı, nefes nefese",
+          "sfx": "notify.wav",
+          "padAfterFrames": 1,
+          "audioSrc": "audio/24-saat-1/line_001.mp3",
+          "speechInFrames": 65,
+          "durationInFrames": 66,
+          "startFrame": 1,
+          "absoluteStartFrame": 1
+        }
+      ],
+      "location": "Bedroom",
+      "timeOfDay": "morning",
+      "atmosphere": "dust_motes",
+      "cameraMove": "dramatic_push",
+      "characterPose": "standing",
+      "floatingUi": [
+        {
+          "kind": "notification",
+          "title": "BANKA",
+          "text": "+$1,000,000",
+          "tone": "accent",
+          "afterLine": "line_001"
+        }
+      ],
+      "sceneType": "CinematicLocationScene",
+      "character": {
+        "skin": "#E8C4A2",
+        "hair": "#1F2937",
+        "shirt": "#8B5CF6",
+        "mood": "tense",
+        "glasses": false,
+        "offsetX": 0,
+        "scale": 1,
+        "pose": "standing"
+      },
+      "characterOpacity": 1,
+      "characters": [
+        {
+          "config": {
+            "id": "protagonist",
+            "name": "Mert",
+            "silhouette": "slim",
+            "skinTone": "medium",
+            "hairStyle": "messy",
+            "hairColor": "#1F2937",
+            "outfit": "hoodie",
+            "outfitColor": "#2563EB",
+            "accessory": "none",
+            "expression": "neutral",
+            "pose": "standing"
+          },
+          "position": "center",
+          "facing": "right",
+          "expression": "shocked",
+          "pose": "holding_object",
+          "opacity": 1
+        }
+      ],
+      "startFrame": 0,
+      "durationInFrames": 75
+    },
+    {
+      "counterValue": "$1,000,000",
+      "counterStatus": "neutral",
+      "timeLeft": "23:58:41",
+      "panicLevel": 0.1,
+      "id": "sc_02",
+      "leadInFrames": 2,
+      "breathFrames": 8,
+      "dayLabel": "GÜN 01 | 06:01",
+      "lines": [
+        {
+          "id": "sc_02_msg_01",
+          "speaker": "protagonist",
+          "text": "Gelen +$1,000,000",
+          "side": "left",
+          "sfx": "notify.wav",
+          "silent": true,
+          "subtitle": false,
+          "typingFrames": 12,
+          "audioSrc": null,
+          "speechInFrames": 24,
+          "durationInFrames": 31,
+          "startFrame": 2,
+          "absoluteStartFrame": 77
+        },
+        {
+          "id": "sc_02_msg_02",
+          "speaker": "protagonist",
+          "text": "Harcanmayan yarın borç!",
+          "side": "left",
+          "sfx": "notify.wav",
+          "silent": true,
+          "subtitle": false,
+          "typingFrames": 12,
+          "audioSrc": null,
+          "speechInFrames": 35,
+          "durationInFrames": 42,
+          "startFrame": 33,
+          "absoluteStartFrame": 108
+        },
+        {
+          "id": "line_002",
+          "speaker": "protagonist",
+          "text": "Yarına kadar harcamazsam, hepsi borç yazılacak.",
+          "stylePrompt": "gergin, net, hızlı",
+          "bubble": false,
+          "padAfterFrames": 1,
+          "audioSrc": "audio/24-saat-1/line_002.mp3",
+          "speechInFrames": 84,
+          "durationInFrames": 85,
+          "startFrame": 75,
+          "absoluteStartFrame": 150
+        }
+      ],
+      "sceneType": "PhoneChatScene",
+      "device": "phone",
+      "contactName": "Hesabım",
+      "contactStatus": "Kullanılabilir bakiye",
+      "uiStyle": "bank_app",
+      "amount": "$1,000,000",
+      "mySpeaker": "protagonist",
+      "appName": "24 SAAT",
+      "startFrame": 75,
+      "durationInFrames": 168
+    },
+    {
+      "counterValue": "$1,000,000",
+      "counterStatus": "neutral",
+      "timeLeft": "20:50:00",
+      "panicLevel": 0.15,
+      "id": "sc_03",
+      "leadInFrames": 2,
+      "breathFrames": 8,
+      "dayLabel": "GÜN 01 | 09:10",
+      "lines": [
+        {
+          "id": "line_003",
+          "speaker": "protagonist",
+          "text": "Bu evi hemen alıyorum.",
+          "stylePrompt": "heyecanlı, emir verir gibi",
+          "sfx": "city-ambience.wav",
+          "padAfterFrames": 1,
+          "audioSrc": "audio/24-saat-1/line_003.mp3",
+          "speechInFrames": 48,
+          "durationInFrames": 49,
+          "startFrame": 2,
+          "absoluteStartFrame": 245
+        },
+        {
+          "id": "line_004",
+          "speaker": "realtor",
+          "text": "Tapu iki ay sürer. Noter de dolu.",
+          "stylePrompt": "sakin, umursamaz",
+          "padAfterFrames": 1,
+          "audioSrc": "audio/24-saat-1/line_004.mp3",
+          "speechInFrames": 72,
+          "durationInFrames": 73,
+          "startFrame": 51,
+          "absoluteStartFrame": 294
+        }
+      ],
+      "location": "Office",
+      "timeOfDay": "day",
+      "atmosphere": "none",
+      "cameraMove": "slow_zoom_in",
+      "characterPose": "standing",
+      "sceneType": "CinematicLocationScene",
+      "character": {
+        "skin": "#E8C4A2",
+        "hair": "#1F2937",
+        "shirt": "#8B5CF6",
+        "mood": "tense",
+        "glasses": false,
+        "offsetX": 0,
+        "scale": 1,
+        "pose": "standing"
+      },
+      "characters": [
+        {
+          "config": {
+            "id": "protagonist",
+            "name": "Mert",
+            "silhouette": "slim",
+            "skinTone": "medium",
+            "hairStyle": "messy",
+            "hairColor": "#1F2937",
+            "outfit": "hoodie",
+            "outfitColor": "#2563EB",
+            "accessory": "none",
+            "expression": "neutral",
+            "pose": "standing"
+          },
+          "position": "left",
+          "facing": "right",
+          "expression": "smirk",
+          "pose": "pointing"
+        },
+        {
+          "config": {
+            "id": "realtor",
+            "name": "Emlakçı",
+            "silhouette": "broad",
+            "skinTone": "light",
+            "hairStyle": "short",
+            "hairColor": "#4B5563",
+            "outfit": "suit",
+            "outfitColor": "#111827",
+            "accessory": "glasses",
+            "expression": "neutral",
+            "pose": "standing"
+          },
+          "position": "right",
+          "facing": "left",
+          "expression": "neutral",
+          "pose": "holding_object"
+        }
+      ],
+      "startFrame": 243,
+      "durationInFrames": 132
+    },
+    {
+      "counterValue": "$1,000,000",
+      "counterStatus": "red",
+      "timeLeft": "18:30:00",
+      "panicLevel": 0.3,
+      "id": "sc_04",
+      "leadInFrames": 2,
+      "breathFrames": 8,
+      "dayLabel": "GÜN 01 | 11:30",
+      "lines": [
+        {
+          "id": "line_005",
+          "speaker": "protagonist",
+          "text": "Ev, iki ay.",
+          "stylePrompt": "hızlı montaj tonu",
+          "sfx": "counter-down.wav",
+          "padAfterFrames": 1,
+          "audioSrc": "audio/24-saat-1/line_005.mp3",
+          "speechInFrames": 38,
+          "durationInFrames": 39,
+          "startFrame": 2,
+          "absoluteStartFrame": 377
+        },
+        {
+          "id": "line_006",
+          "speaker": "protagonist",
+          "text": "Araba, kırk sekiz saat.",
+          "stylePrompt": "hızlı, sinirli",
+          "padAfterFrames": 1,
+          "audioSrc": "audio/24-saat-1/line_006.mp3",
+          "speechInFrames": 55,
+          "durationInFrames": 56,
+          "startFrame": 41,
+          "absoluteStartFrame": 416
+        },
+        {
+          "id": "line_007",
+          "speaker": "protagonist",
+          "text": "Kargo, üç gün.",
+          "stylePrompt": "bıkkın, hızlı",
+          "padAfterFrames": 1,
+          "audioSrc": "audio/24-saat-1/line_007.mp3",
+          "speechInFrames": 36,
+          "durationInFrames": 37,
+          "startFrame": 97,
+          "absoluteStartFrame": 472
+        }
+      ],
+      "sceneType": "ComicGridScene",
+      "panels": [
+        {
+          "location": "Office",
+          "timeOfDay": "day",
+          "characters": [
+            {
+              "config": {
+                "id": "realtor",
+                "name": "Emlakçı",
+                "silhouette": "broad",
+                "skinTone": "light",
+                "hairStyle": "short",
+                "hairColor": "#4B5563",
+                "outfit": "suit",
+                "outfitColor": "#111827",
+                "accessory": "glasses",
+                "expression": "neutral",
+                "pose": "standing"
+              },
+              "position": "right",
+              "facing": "left",
+              "expression": "neutral",
+              "pose": "standing"
+            },
+            {
+              "config": {
+                "id": "protagonist",
+                "name": "Mert",
+                "silhouette": "slim",
+                "skinTone": "medium",
+                "hairStyle": "messy",
+                "hairColor": "#1F2937",
+                "outfit": "hoodie",
+                "outfitColor": "#2563EB",
+                "accessory": "none",
+                "expression": "neutral",
+                "pose": "standing"
+              },
+              "position": "left",
+              "facing": "right",
+              "expression": "worried",
+              "pose": "standing"
+            }
+          ],
+          "caption": "EMLAK",
+          "badge": "TAPU: 2 AY"
+        },
+        {
+          "location": "Street",
+          "timeOfDay": "day",
+          "characters": [
+            {
+              "config": {
+                "id": "protagonist",
+                "name": "Mert",
+                "silhouette": "slim",
+                "skinTone": "medium",
+                "hairStyle": "messy",
+                "hairColor": "#1F2937",
+                "outfit": "hoodie",
+                "outfitColor": "#2563EB",
+                "accessory": "none",
+                "expression": "neutral",
+                "pose": "standing"
+              },
+              "position": "center",
+              "facing": "right",
+              "expression": "angry",
+              "pose": "standing"
+            }
+          ],
+          "caption": "OTO GALERİ",
+          "badge": "ONAY: 48 SAAT"
+        },
+        {
+          "location": "LivingRoom",
+          "timeOfDay": "day",
+          "characters": [
+            {
+              "config": {
+                "id": "protagonist",
+                "name": "Mert",
+                "silhouette": "slim",
+                "skinTone": "medium",
+                "hairStyle": "messy",
+                "hairColor": "#1F2937",
+                "outfit": "hoodie",
+                "outfitColor": "#2563EB",
+                "accessory": "none",
+                "expression": "neutral",
+                "pose": "standing"
+              },
+              "position": "center",
+              "facing": "left",
+              "expression": "tired",
+              "pose": "holding_object"
+            }
+          ],
+          "caption": "ONLINE SEPET",
+          "badge": "KARGO: 3 GÜN"
+        }
+      ],
+      "startFrame": 375,
+      "durationInFrames": 142
+    },
+    {
+      "counterValue": "$997,200",
+      "counterStatus": "green",
+      "timeLeft": "15:05:00",
+      "panicLevel": 0.35,
+      "id": "sc_05",
+      "leadInFrames": 2,
+      "breathFrames": 8,
+      "dayLabel": "GÜN 01 | 14:55",
+      "lines": [
+        {
+          "id": "line_008",
+          "speaker": "protagonist",
+          "text": "Yüzük geçti. Sırada dev kolye var.",
+          "stylePrompt": "umutlu, hızlı",
+          "sfx": "cash-register.wav",
+          "padAfterFrames": 1,
+          "audioSrc": "audio/24-saat-1/line_008.mp3",
+          "speechInFrames": 62,
+          "durationInFrames": 63,
+          "startFrame": 2,
+          "absoluteStartFrame": 519
+        },
+        {
+          "id": "line_016",
+          "speaker": "jeweler",
+          "text": "Hayırlı olsun.",
+          "stylePrompt": "keyifli",
+          "padAfterFrames": 1,
+          "audioSrc": "audio/24-saat-1/line_016.mp3",
+          "speechInFrames": 67,
+          "durationInFrames": 68,
+          "startFrame": 65,
+          "absoluteStartFrame": 582
+        }
+      ],
+      "location": "MarketAisle",
+      "locationVariant": "checkout",
+      "timeOfDay": "day",
+      "atmosphere": "none",
+      "cameraMove": "pan_right",
+      "characterPose": "standing",
+      "floatingUi": [
+        {
+          "kind": "stat",
+          "title": "YÜZÜK",
+          "text": "-$2,800",
+          "tone": "accent",
+          "afterLine": "line_008"
+        }
+      ],
+      "sceneType": "CinematicLocationScene",
+      "character": {
+        "skin": "#E8C4A2",
+        "hair": "#1F2937",
+        "shirt": "#8B5CF6",
+        "mood": "tense",
+        "glasses": false,
+        "offsetX": 0,
+        "scale": 1,
+        "pose": "standing"
+      },
+      "characters": [
+        {
+          "config": {
+            "id": "protagonist",
+            "name": "Mert",
+            "silhouette": "slim",
+            "skinTone": "medium",
+            "hairStyle": "messy",
+            "hairColor": "#1F2937",
+            "outfit": "hoodie",
+            "outfitColor": "#2563EB",
+            "accessory": "none",
+            "expression": "neutral",
+            "pose": "standing"
+          },
+          "position": "left",
+          "facing": "right",
+          "expression": "smirk",
+          "pose": "pointing"
+        },
+        {
+          "config": {
+            "id": "jeweler",
+            "name": "Kuyumcu",
+            "silhouette": "elderly",
+            "skinTone": "medium",
+            "hairStyle": "bald",
+            "hairColor": "#9CA3AF",
+            "outfit": "coat",
+            "outfitColor": "#374151",
+            "accessory": "glasses",
+            "expression": "neutral",
+            "pose": "standing"
+          },
+          "position": "right",
+          "facing": "left",
+          "expression": "neutral",
+          "pose": "holding_object"
+        }
+      ],
+      "startFrame": 517,
+      "durationInFrames": 141
+    },
+    {
+      "counterValue": "$997,200",
+      "counterStatus": "red",
+      "timeLeft": "15:02:00",
+      "panicLevel": 0.45,
+      "id": "sc_06",
+      "leadInFrames": 2,
+      "breathFrames": 8,
+      "dayLabel": "GÜN 01 | 14:58",
+      "lines": [
+        {
+          "id": "line_009",
+          "speaker": "jeweler",
+          "text": "Üzgünüm. Günlük limit aşıldı.",
+          "stylePrompt": "soğuk, net",
+          "sfx": "card-declined.wav",
+          "padAfterFrames": 1,
+          "audioSrc": "audio/24-saat-1/line_009.mp3",
+          "speechInFrames": 120,
+          "durationInFrames": 121,
+          "startFrame": 2,
+          "absoluteStartFrame": 660
+        }
+      ],
+      "timeOfDay": "day",
+      "sceneType": "ArtifactFocusScene",
+      "variant": "receipt_bill",
+      "surface": "hand",
+      "title": "POS · RED",
+      "body": [
+        "KUYUMCU  14:58",
+        "KOLYE     $640,000",
+        "GÜNLÜK LİMİT AŞILDI — RED"
+      ],
+      "highlight": "GÜNLÜK LİMİT AŞILDI — RED",
+      "mark": "circle",
+      "startFrame": 658,
+      "durationInFrames": 131
+    },
+    {
+      "counterValue": "$996,915",
+      "counterStatus": "red",
+      "timeLeft": "10:20:00",
+      "panicLevel": 0.55,
+      "id": "sc_07",
+      "leadInFrames": 2,
+      "breathFrames": 8,
+      "dayLabel": "GÜN 01 | 19:40",
+      "lines": [
+        {
+          "id": "line_010",
+          "speaker": "protagonist",
+          "text": "Hayalim dev bir parti.",
+          "stylePrompt": "ironik, yorgun",
+          "sfx": "paper-rustle.wav",
+          "padAfterFrames": 1,
+          "audioSrc": "audio/24-saat-1/line_010.mp3",
+          "speechInFrames": 65,
+          "durationInFrames": 66,
+          "startFrame": 2,
+          "absoluteStartFrame": 791
+        },
+        {
+          "id": "line_011",
+          "speaker": "barista",
+          "text": "Yemek iki yüz, fatura seksen beş dolar.",
+          "stylePrompt": "neşeli, gündelik",
+          "padAfterFrames": 1,
+          "audioSrc": "audio/24-saat-1/line_011.mp3",
+          "speechInFrames": 79,
+          "durationInFrames": 80,
+          "startFrame": 68,
+          "absoluteStartFrame": 857
+        }
+      ],
+      "timeOfDay": "sunset",
+      "sceneType": "SplitContrastScene",
+      "top": {
+        "location": "Rooftop",
+        "timeOfDay": "sunset",
+        "characters": [
+          {
+            "config": {
+              "id": "protagonist",
+              "name": "Mert",
+              "silhouette": "slim",
+              "skinTone": "medium",
+              "hairStyle": "messy",
+              "hairColor": "#1F2937",
+              "outfit": "hoodie",
+              "outfitColor": "#2563EB",
+              "accessory": "none",
+              "expression": "neutral",
+              "pose": "standing"
+            },
+            "position": "center",
+            "facing": "right",
+            "expression": "smirk",
+            "pose": "pointing"
+          }
+        ],
+        "label": "HAYAL",
+        "badge": "$900,000 PARTİ"
+      },
+      "bottom": {
+        "location": "TransitCafe",
+        "timeOfDay": "sunset",
+        "characters": [
+          {
+            "config": {
+              "id": "protagonist",
+              "name": "Mert",
+              "silhouette": "slim",
+              "skinTone": "medium",
+              "hairStyle": "messy",
+              "hairColor": "#1F2937",
+              "outfit": "hoodie",
+              "outfitColor": "#2563EB",
+              "accessory": "none",
+              "expression": "neutral",
+              "pose": "standing"
+            },
+            "position": "left",
+            "facing": "right",
+            "expression": "tired",
+            "pose": "sitting"
+          },
+          {
+            "config": {
+              "id": "barista",
+              "name": "Barista",
+              "silhouette": "tall",
+              "skinTone": "tan",
+              "hairStyle": "bun",
+              "hairColor": "#3B2314",
+              "outfit": "tshirt",
+              "outfitColor": "#0F766E",
+              "accessory": "none",
+              "expression": "neutral",
+              "pose": "standing"
+            },
+            "position": "right",
+            "facing": "left",
+            "expression": "neutral",
+            "pose": "holding_object"
+          }
+        ],
+        "label": "GERÇEK",
+        "badge": "$200 + $85"
+      },
+      "startFrame": 789,
+      "durationInFrames": 156
+    },
+    {
+      "counterValue": "$996,915",
+      "counterStatus": "red",
+      "timeLeft": "06:48:00",
+      "panicLevel": 0.7,
+      "id": "sc_08",
+      "leadInFrames": 2,
+      "breathFrames": 8,
+      "dayLabel": "GÜN 01 | 23:12",
+      "lines": [
+        {
+          "id": "line_012",
+          "speaker": "protagonist",
+          "text": "Gece oldu. Bakiyem hâlâ dokuz yüz doksan altı bin dokuz yüz on beş dolar.",
+          "stylePrompt": "bitkin, kısık",
+          "sfx": "heartbeat.wav",
+          "padAfterFrames": 1,
+          "audioSrc": "audio/24-saat-1/line_012.mp3",
+          "speechInFrames": 151,
+          "durationInFrames": 152,
+          "startFrame": 2,
+          "absoluteStartFrame": 947
+        }
+      ],
+      "location": "Bedroom",
+      "timeOfDay": "night",
+      "atmosphere": "screen_glow",
+      "cameraMove": "slow_zoom_in",
+      "characters": [
+        {
+          "config": {
+            "id": "protagonist",
+            "name": "Mert",
+            "silhouette": "slim",
+            "skinTone": "medium",
+            "hairStyle": "messy",
+            "hairColor": "#1F2937",
+            "outfit": "hoodie",
+            "outfitColor": "#2563EB",
+            "accessory": "none",
+            "expression": "neutral",
+            "pose": "standing"
+          },
+          "position": "center",
+          "facing": "right",
+          "expression": "tired",
+          "pose": "sitting",
+          "opacity": 0.82
+        }
+      ],
+      "sceneType": "PureStoryScene",
+      "startFrame": 945,
+      "durationInFrames": 162
+    },
+    {
+      "counterValue": "$996,915",
+      "counterStatus": "red",
+      "timeLeft": "06:20:00",
+      "panicLevel": 0.75,
+      "id": "sc_09",
+      "leadInFrames": 2,
+      "breathFrames": 8,
+      "dayLabel": "GÜN 01 | 23:40",
+      "lines": [
+        {
+          "id": "line_013",
+          "speaker": "protagonist",
+          "text": "Herkes yarın gel diyor. Sistem bu parayı harcatmamak için kurulmuş.",
+          "stylePrompt": "fark etmiş, ürkmüş",
+          "padAfterFrames": 1,
+          "audioSrc": "audio/24-saat-1/line_013.mp3",
+          "speechInFrames": 118,
+          "durationInFrames": 119,
+          "startFrame": 2,
+          "absoluteStartFrame": 1109
+        }
+      ],
+      "location": "CitySkyline",
+      "timeOfDay": "night",
+      "atmosphere": "city_fog",
+      "cameraMove": "slow_zoom_out",
+      "characters": [
+        {
+          "config": {
+            "id": "protagonist",
+            "name": "Mert",
+            "silhouette": "slim",
+            "skinTone": "medium",
+            "hairStyle": "messy",
+            "hairColor": "#1F2937",
+            "outfit": "hoodie",
+            "outfitColor": "#2563EB",
+            "accessory": "none",
+            "expression": "neutral",
+            "pose": "standing"
+          },
+          "position": "center",
+          "facing": "left",
+          "expression": "worried",
+          "pose": "turning_back",
+          "opacity": 0.82
+        }
+      ],
+      "sceneType": "PureStoryScene",
+      "startFrame": 1107,
+      "durationInFrames": 129
+    },
+    {
+      "counterValue": "$996,915",
+      "counterStatus": "red",
+      "timeLeft": "05:14:22",
+      "panicLevel": 0.85,
+      "id": "sc_10",
+      "leadInFrames": 2,
+      "breathFrames": 8,
+      "dayLabel": "GÜN 02 | 00:45",
+      "lines": [
+        {
+          "id": "line_014",
+          "speaker": "protagonist",
+          "text": "Bir ipucu geldi. Harcamak zorunda değilsin. Kaybetmen de sayılır.",
+          "stylePrompt": "şaşkın, yavaşlayan",
+          "sfx": "counter-down.wav",
+          "padAfterFrames": 1,
+          "audioSrc": "audio/24-saat-1/line_014.mp3",
+          "speechInFrames": 132,
+          "durationInFrames": 133,
+          "startFrame": 2,
+          "absoluteStartFrame": 1238
+        }
+      ],
+      "sceneType": "DataReportScene",
+      "title": "YENİ STRATEJİ",
+      "subtitle": "GÜN 02 | 00:45",
+      "stats": [
+        {
+          "label": "Kalan",
+          "value": "$996,915",
+          "tone": "accent"
+        },
+        {
+          "label": "Süre",
+          "value": "05:14:22",
+          "tone": "accent"
+        }
+      ],
+      "bullets": [
+        "İpucu: Harcamak zorunda değilsin",
+        "Kaybetmen de sayılır"
+      ],
+      "startFrame": 1236,
+      "durationInFrames": 143
+    },
+    {
+      "counterValue": "$996,915",
+      "counterStatus": "red",
+      "timeLeft": "05:14:10",
+      "panicLevel": 1,
+      "id": "sc_11",
+      "leadInFrames": 2,
+      "breathFrames": 8,
+      "dayLabel": "GÜN 02 | 00:46",
+      "lines": [
+        {
+          "id": "line_015",
+          "speaker": "protagonist",
+          "text": "Kaybetmek de sayılıyorsa, beş saatte bir milyon doları nasıl kaybederdin?",
+          "stylePrompt": "doğrudan izleyiciye, keskin",
+          "sfx": "glitch.wav",
+          "padAfterFrames": 1,
+          "audioSrc": "audio/24-saat-1/line_015.mp3",
+          "speechInFrames": 122,
+          "durationInFrames": 123,
+          "startFrame": 2,
+          "absoluteStartFrame": 1381
+        }
+      ],
+      "location": "Rooftop",
+      "timeOfDay": "night",
+      "atmosphere": "none",
+      "cameraMove": "dramatic_push",
+      "characterPose": "standing",
+      "sceneType": "CinematicLocationScene",
+      "character": {
+        "skin": "#E8C4A2",
+        "hair": "#1F2937",
+        "shirt": "#8B5CF6",
+        "mood": "tense",
+        "glasses": false,
+        "offsetX": 0,
+        "scale": 1,
+        "pose": "standing"
+      },
+      "characterOpacity": 0.82,
+      "characters": [
+        {
+          "config": {
+            "id": "protagonist",
+            "name": "Mert",
+            "silhouette": "slim",
+            "skinTone": "medium",
+            "hairStyle": "messy",
+            "hairColor": "#1F2937",
+            "outfit": "hoodie",
+            "outfitColor": "#2563EB",
+            "accessory": "none",
+            "expression": "neutral",
+            "pose": "standing"
+          },
+          "position": "center",
+          "facing": "right",
+          "expression": "worried",
+          "pose": "standing",
+          "opacity": 0.82
+        }
+      ],
+      "startFrame": 1379,
+      "durationInFrames": 133
+    }
+  ],
+  "totalDurationInFrames": 1512,
+  "builtAt": "2026-12-04T11:14:49.068Z",
+  "buildMode": "elevenlabs"
+}

@@ -1,0 +1,370 @@
+{
+  "meta": {
+    "seriesName": "GÖRÜNÜRLÜK",
+    "episodeNumber": 1,
+    "title": "Sensör Beni Görmedi",
+    "format": "9:16",
+    "fps": 30,
+    "counterLabel": "GÖRÜNÜRLÜK",
+    "counterWorseWhen": "decreases"
+  },
+  "storyMemory": {
+    "currentDay": 1,
+    "endingCounterValue": "%89",
+    "endingCharacterOpacity": 0.82,
+    "keyEventsSoFar": [
+      "Marketin otomatik kapısı karakteri algılamadı; arkadan gelen yabancıya anında açıldı.",
+      "Telefonda GÖRÜNÜRLÜK sayacı belirdi: %94.",
+      "Barista ve en yakın arkadaşı onu görmedi.",
+      "Annesi telefonda sesini duymadı, 'yanlış numara' deyip kapattı.",
+      "Kamerada kendi kenarlarının silikleştiğini gördü."
+    ],
+    "activeTask": "Gün 2: %5 kazanmak için en büyük sırrını bir yabancıya anlat.",
+    "openMysteries": [
+      "Sayacı kim gönderiyor ve görevleri kim yazıyor?",
+      "Görünürlük neden tam olarak dün gece düşmeye başladı?",
+      "%0'a ulaşan başkaları da oldu mu?"
+    ],
+    "nextEpisodeHook": "Sırrını anlatacağı yabancı, cümlesini o daha ağzını açmadan tamamlıyor."
+  },
+  "scenes": [
+    {
+      "id": "sc_01",
+      "beat": "hook_0_3s",
+      "chapter": "GÜN 01 | 08:15",
+      "sceneType": "CinematicLocationScene",
+      "sfx": "automatic_door",
+      "counterValue": "%94",
+      "visualData": {
+        "location": "street",
+        "timeOfDay": "morning",
+        "atmosphere": "city_fog",
+        "cameraMove": "dramatic_push",
+        "characterPose": "standing",
+        "characterOpacity": 1.0,
+        "floatingUi": {
+          "type": "alert_box",
+          "title": "SENSÖR",
+          "body": "Hareket algılanmadı."
+        }
+      },
+      "lines": [
+        {
+          "id": "line_001",
+          "speaker": "protagonist",
+          "stylePrompt": "şaşkın, nefesi kesilmiş, hızlı",
+          "text": "Marketin kapısı açılmadı. Önünde üç kez zıpladım."
+        },
+        {
+          "id": "line_002",
+          "speaker": "protagonist",
+          "stylePrompt": "inanmaz, kısık",
+          "text": "Sensör beni görmedi."
+        }
+      ]
+    },
+    {
+      "id": "sc_02",
+      "beat": "hook_0_3s",
+      "chapter": "GÜN 01 | 08:15",
+      "sceneType": "CinematicLocationScene",
+      "sfx": "automatic_door",
+      "counterValue": "%94",
+      "visualData": {
+        "location": "street",
+        "timeOfDay": "morning",
+        "atmosphere": "city_fog",
+        "cameraMove": "pan_right",
+        "characterPose": "shocked",
+        "characterOpacity": 0.97
+      },
+      "lines": [
+        {
+          "id": "line_003",
+          "speaker": "protagonist",
+          "stylePrompt": "donuk, hızlanan",
+          "text": "Arkamdan bir adam geldi. Kapı ona anında açıldı."
+        }
+      ]
+    },
+    {
+      "id": "sc_03",
+      "beat": "bridge_3_8s",
+      "chapter": "GÜN 01 | 08:16",
+      "sceneType": "PhoneChatScene",
+      "sfx": "notification",
+      "counterValue": "%94",
+      "visualData": {
+        "location": "street",
+        "timeOfDay": "morning",
+        "atmosphere": "none",
+        "cameraMove": "slow_zoom_in",
+        "characterPose": "holding_phone",
+        "characterOpacity": 0.97,
+        "messages": [
+          { "sender": "other", "text": "GÖRÜNÜRLÜK: %94", "time": "08:16" },
+          { "sender": "other", "text": "Her gece düşer.", "time": "08:16" },
+          { "sender": "me", "text": "bu ne", "time": "08:16" }
+        ]
+      },
+      "lines": [
+        {
+          "id": "line_004",
+          "speaker": "protagonist",
+          "stylePrompt": "tedirgin, alçak",
+          "text": "Telefonum titredi. Görünürlük: yüzde doksan dört."
+        }
+      ]
+    },
+    {
+      "id": "sc_04",
+      "beat": "escalation",
+      "chapter": "GÜN 01 | 09:40",
+      "sceneType": "CinematicLocationScene",
+      "sfx": "city_ambience",
+      "counterValue": "%94",
+      "visualData": {
+        "location": "transit_cafe",
+        "variant": "cafe",
+        "timeOfDay": "day",
+        "atmosphere": "none",
+        "cameraMove": "slow_zoom_in",
+        "characterPose": "standing",
+        "characterOpacity": 0.95
+      },
+      "lines": [
+        {
+          "id": "line_005",
+          "speaker": "protagonist",
+          "stylePrompt": "şaşkın",
+          "text": "Barista gözlerimin içine baktı. Arkamdakine sipariş sordu."
+        }
+      ]
+    },
+    {
+      "id": "sc_05",
+      "beat": "escalation",
+      "chapter": "GÜN 01 | 11:20",
+      "sceneType": "CinematicLocationScene",
+      "sfx": "heartbeat",
+      "counterValue": "%92",
+      "visualData": {
+        "location": "school",
+        "variant": "hallway",
+        "timeOfDay": "day",
+        "atmosphere": "dust_motes",
+        "cameraMove": "pan_left",
+        "characterPose": "walking",
+        "characterOpacity": 0.92,
+        "floatingUi": {
+          "type": "notification",
+          "title": "GÖRÜNÜRLÜK",
+          "body": "%92"
+        }
+      },
+      "lines": [
+        {
+          "id": "line_007",
+          "speaker": "protagonist",
+          "stylePrompt": "sarsılmış",
+          "text": "Koridorda en yakın arkadaşım omzuma çarptı. Dönüp bakmadı."
+        }
+      ]
+    },
+    {
+      "id": "sc_06",
+      "beat": "escalation",
+      "chapter": "GÜN 01 | 18:50",
+      "sceneType": "CinematicLocationScene",
+      "sfx": "counter_down",
+      "counterValue": "%91",
+      "visualData": {
+        "location": "city_skyline",
+        "timeOfDay": "sunset",
+        "atmosphere": "city_fog",
+        "cameraMove": "slow_zoom_out",
+        "characterPose": "standing",
+        "characterOpacity": 0.9
+      },
+      "lines": [
+        {
+          "id": "line_008",
+          "speaker": "protagonist",
+          "stylePrompt": "yorgun, düşük tempo",
+          "text": "Akşama kadar iki puan daha eridim."
+        }
+      ]
+    },
+    {
+      "id": "sc_07",
+      "beat": "escalation",
+      "chapter": "GÜN 01 | 20:05",
+      "sceneType": "CinematicLocationScene",
+      "sfx": "none",
+      "counterValue": "%91",
+      "visualData": {
+        "location": "bedroom",
+        "timeOfDay": "night",
+        "atmosphere": "screen_glow",
+        "cameraMove": "dramatic_push",
+        "characterPose": "sitting_bed",
+        "characterOpacity": 0.88
+      },
+      "lines": [
+        {
+          "id": "line_009",
+          "speaker": "protagonist",
+          "stylePrompt": "nefes nefese",
+          "text": "Eve koştum. Annemi aradım."
+        }
+      ]
+    },
+    {
+      "id": "sc_08",
+      "beat": "twist",
+      "chapter": "GÜN 01 | 20:06",
+      "sceneType": "PhoneChatScene",
+      "sfx": "phone_hangup",
+      "counterValue": "%91",
+      "visualData": {
+        "location": "bedroom",
+        "timeOfDay": "night",
+        "atmosphere": "screen_glow",
+        "cameraMove": "static",
+        "characterPose": "holding_phone",
+        "characterOpacity": 0.86,
+        "messages": [
+          { "sender": "me", "text": "Anne, benim.", "time": "20:06" },
+          { "sender": "other", "text": "Alo? Alo?", "time": "20:06" },
+          { "sender": "other", "text": "Yanlış numara galiba.", "time": "20:06" }
+        ]
+      },
+      "lines": [
+        {
+          "id": "line_010",
+          "speaker": "protagonist",
+          "stylePrompt": "kırılgan, boğazı düğümlü",
+          "text": "Sesimi duymadı. Yanlış numara galiba, dedi."
+        }
+      ]
+    },
+    {
+      "id": "sc_09",
+      "beat": "twist",
+      "chapter": "GÜN 01 | 20:09",
+      "sceneType": "CinematicLocationScene",
+      "sfx": "glitch",
+      "counterValue": "%91",
+      "visualData": {
+        "location": "bedroom",
+        "timeOfDay": "night",
+        "atmosphere": "screen_glow",
+        "cameraMove": "dramatic_push",
+        "characterPose": "shocked",
+        "characterOpacity": 0.82,
+        "floatingUi": {
+          "type": "alert_box",
+          "title": "KAMERA",
+          "body": "Yüz tanınamadı."
+        }
+      },
+      "lines": [
+        {
+          "id": "line_011",
+          "speaker": "protagonist",
+          "stylePrompt": "ürkmüş, fısıltıya yakın",
+          "text": "Telefonun kamerasına baktım. Kenarlarım siliniyordu."
+        }
+      ]
+    },
+    {
+      "id": "sc_10",
+      "beat": "cliffhanger",
+      "chapter": "GÜN 01 | 23:59",
+      "sceneType": "DataReportScene",
+      "sfx": "counter_down",
+      "counterValue": "%89",
+      "visualData": {
+        "location": "bedroom",
+        "timeOfDay": "night",
+        "atmosphere": "none",
+        "cameraMove": "static",
+        "characterPose": "sitting_bed",
+        "characterOpacity": 0.82,
+        "headline": "GECE DÜŞÜŞÜ",
+        "stats": [
+          { "label": "Görünürlük", "value": "%89" },
+          { "label": "Gece kaybı", "value": "-5" }
+        ],
+        "bullets": ["%0'da kimse yaşadığını hatırlamayacak"]
+      },
+      "lines": [
+        {
+          "id": "line_013",
+          "speaker": "protagonist",
+          "stylePrompt": "düz, kabullenmiş",
+          "text": "Yüzde seksen dokuz. Her gece biraz daha."
+        },
+        {
+          "id": "line_013b",
+          "speaker": "protagonist",
+          "stylePrompt": "soğuk, net",
+          "text": "Sıfırda kimse yaşadığımı hatırlamayacak."
+        }
+      ]
+    },
+    {
+      "id": "sc_11",
+      "beat": "cliffhanger",
+      "chapter": "GÜN 02 | 00:00",
+      "sceneType": "CinematicLocationScene",
+      "sfx": "notification",
+      "counterValue": "%89",
+      "visualData": {
+        "location": "bedroom",
+        "timeOfDay": "night",
+        "atmosphere": "screen_glow",
+        "cameraMove": "slow_zoom_in",
+        "characterPose": "holding_phone",
+        "characterOpacity": 0.82,
+        "floatingUi": {
+          "type": "alert_box",
+          "title": "GÖREV · GÜN 2",
+          "body": "+%5: En büyük sırrını bir yabancıya anlat."
+        }
+      },
+      "lines": [
+        {
+          "id": "line_014",
+          "speaker": "protagonist",
+          "stylePrompt": "gergin, kararsız",
+          "text": "Yarın sırrımı bir yabancıya anlatacağım."
+        }
+      ]
+    },
+    {
+      "id": "sc_12",
+      "beat": "cliffhanger",
+      "chapter": "GÜN 02 | 00:01",
+      "sceneType": "CinematicLocationScene",
+      "sfx": "heartbeat",
+      "counterValue": "%89",
+      "visualData": {
+        "location": "street",
+        "timeOfDay": "night",
+        "atmosphere": "rain",
+        "cameraMove": "slow_zoom_out",
+        "characterPose": "standing",
+        "characterOpacity": 0.82
+      },
+      "lines": [
+        {
+          "id": "line_015",
+          "speaker": "protagonist",
+          "stylePrompt": "doğrudan izleyiciye, net",
+          "text": "Sen olsan kime giderdin?"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,410 @@
+{
+  "meta": {
+    "title": "30 Gün Boyunca Kimse Yalan Söyleyemeseydi",
+    "fps": 30,
+    "counterLabel": "Kalan Arkadaş"
+  },
+  "speakers": {
+    "narrator": { "voiceId": "JBFqnCBsd6RMkjVDRZzb", "role": "Anlatıcı" },
+    "protagonist": { "voiceId": "nPczCjzI2devNBz1zQrb", "role": "Kerem" },
+    "side_char": { "voiceId": "Xb7hH8MSUJpSbSDYk0k2", "role": "Diğerleri" }
+  },
+  "scenes": [
+    {
+      "id": "sc_01",
+      "chapter": "GÜN 03 | 09:41",
+      "sceneType": "SplitCallScene",
+      "sfx": "none",
+      "counterValue": 41,
+      "visualData": {
+        "headline": "İş Görüşmesi — İkinci Tur",
+        "subhead": "ik-4821-xk",
+        "mood": "absurd",
+        "characterAction": "shocked"
+      },
+      "lines": [
+        {
+          "id": "line_001",
+          "speaker": "narrator",
+          "text": "Kerem'in üç gündür yalan söyleyememe gibi küçük bir sorunu var."
+        },
+        {
+          "id": "line_002",
+          "speaker": "side_char",
+          "text": "Peki, kendinizi beş yıl sonra nerede görüyorsunuz?"
+        },
+        {
+          "id": "line_003",
+          "speaker": "protagonist",
+          "text": "Burada değil. Kesinlikle burada değil."
+        },
+        {
+          "id": "line_004",
+          "speaker": "side_char",
+          "text": "Anlıyorum. Ben de pazartesi istifa ediyorum."
+        },
+        {
+          "id": "line_005",
+          "speaker": "narrator",
+          "text": "O gün şehirde kırk bin iş görüşmesi böyle bitti."
+        }
+      ]
+    },
+
+    {
+      "id": "sc_02",
+      "chapter": "GÜN 01",
+      "sceneType": "ChapterCard",
+      "sfx": "glitch",
+      "counterValue": 41,
+      "visualData": {
+        "headline": "KİMSE YALAN SÖYLEYEMİYOR",
+        "subhead": "Üç gün önce, sebebi açıklanmadan, bir şehir dürüst oldu.",
+        "mood": "absurd"
+      },
+      "lines": [
+        {
+          "id": "line_006",
+          "speaker": "narrator",
+          "text": "Salı sabahı hiç kimse yalan söyleyemiyordu. Nedenini kimse bilmiyordu."
+        }
+      ]
+    },
+
+    {
+      "id": "sc_03",
+      "chapter": "GÜN 01 | 11:20",
+      "sceneType": "VectorCharacterScene",
+      "sfx": "none",
+      "counterValue": 41,
+      "visualData": {
+        "headline": "ilk gün herkes bunu eğlenceli buldu",
+        "mood": "calm",
+        "characterAction": "talking",
+        "bullets": [
+          "durum: dürüst",
+          "filtre: yok",
+          "geri alma: yok"
+        ]
+      },
+      "lines": [
+        {
+          "id": "line_007",
+          "speaker": "protagonist",
+          "text": "Patronuma sunumunun berbat olduğunu söyledim. Çok güldük."
+        },
+        {
+          "id": "line_008",
+          "speaker": "narrator",
+          "text": "Kerem güldü. Patronu gülmedi."
+        },
+        {
+          "id": "line_009",
+          "speaker": "protagonist",
+          "text": "Sonra o da bana aynı şeyi söyledi. Haklıydı."
+        }
+      ]
+    },
+
+    {
+      "id": "sc_04",
+      "chapter": "GÜN 02 | 13:05",
+      "sceneType": "PhoneChatScene",
+      "sfx": "notification",
+      "counterValue": 41,
+      "visualData": {
+        "headline": "Daire Grubu",
+        "subhead": "on dört kişi · çevrimiçi",
+        "mood": "absurd",
+        "messages": [
+          { "sender": "other", "text": "Bu akşam herkes müsait mi?", "time": "13:05" },
+          { "sender": "me", "text": "Müsaidim ama gelmek istemiyorum.", "time": "13:05" },
+          { "sender": "other", "text": "Ben de seni çağırmak istememiştim.", "time": "13:06" },
+          { "sender": "other", "text": "Bu grubu niye kurduk biz?", "time": "13:06" }
+        ]
+      },
+      "lines": []
+    },
+
+    {
+      "id": "sc_05",
+      "chapter": "GÜN 05 | 18:00",
+      "sceneType": "DataReportScene",
+      "sfx": "counter_up",
+      "counterValue": 38,
+      "visualData": {
+        "headline": "Beşinci Günün Bilançosu",
+        "subhead": "Şehir, kendi hakkında çok şey öğrendi.",
+        "mood": "tense",
+        "stats": [
+          { "label": "Biten arkadaşlık", "value": "3" },
+          { "label": "İptal edilen randevu", "value": "614" },
+          { "label": "Yayından kalkan reklam", "value": "%96", "progress": 96 }
+        ]
+      },
+      "lines": [
+        {
+          "id": "line_010",
+          "speaker": "narrator",
+          "text": "Beşinci günde reklam sektörü tamamen çöktü."
+        },
+        {
+          "id": "line_011",
+          "speaker": "narrator",
+          "text": "Hiçbir ürün, kutusunun üstünde yazan şeyi yapmıyordu."
+        },
+        {
+          "id": "line_012",
+          "speaker": "narrator",
+          "text": "Market rafları bir gecede yarı yarıya boşaldı."
+        }
+      ]
+    },
+
+    {
+      "id": "sc_06",
+      "chapter": "GÜN 09 | 10:00",
+      "sceneType": "SplitCallScene",
+      "sfx": "none",
+      "counterValue": 38,
+      "visualData": {
+        "headline": "Haftalık Durum Toplantısı",
+        "subhead": "otm-9014-tr",
+        "mood": "absurd",
+        "characterAction": "idle"
+      },
+      "lines": [
+        {
+          "id": "line_013",
+          "speaker": "side_char",
+          "text": "Açık konuşayım, bu toplantı gereksiz. Hep gereksizdi."
+        },
+        {
+          "id": "line_014",
+          "speaker": "protagonist",
+          "text": "Bunu dört yıldır biliyorduk."
+        },
+        {
+          "id": "line_015",
+          "speaker": "side_char",
+          "text": "Ben de biliyordum. Yine de devam edelim."
+        },
+        {
+          "id": "line_016",
+          "speaker": "narrator",
+          "text": "O hafta toplantılar ortalama dokuz dakikaya düştü. Kimse şikâyet etmedi."
+        }
+      ]
+    },
+
+    {
+      "id": "sc_07",
+      "chapter": "GÜN 12 | 03:02",
+      "sceneType": "VectorCharacterScene",
+      "sfx": "none",
+      "counterValue": 31,
+      "visualData": {
+        "headline": "gece üç, kimse aramıyor",
+        "mood": "emotional",
+        "characterAction": "idle",
+        "bullets": [
+          "cevaplanmamış: 0",
+          "gelen mesaj: 0",
+          "son arama: 6 gün önce"
+        ]
+      },
+      "lines": [
+        {
+          "id": "line_017",
+          "speaker": "narrator",
+          "text": "On ikinci gecede Kerem kaç arkadaşı kaldığını saydı."
+        },
+        {
+          "id": "line_018",
+          "speaker": "protagonist",
+          "text": "Otuz bir. Üç hafta önce kırk birdi."
+        },
+        {
+          "id": "line_019",
+          "speaker": "narrator",
+          "text": "Hiçbiriyle kavga etmemişti. Sadece doğruyu söylemişlerdi."
+        }
+      ]
+    },
+
+    {
+      "id": "sc_08",
+      "chapter": "GÜN 18 | 09:00",
+      "sceneType": "DataReportScene",
+      "sfx": "counter_up",
+      "counterValue": 17,
+      "visualData": {
+        "headline": "Üçüncü Hafta",
+        "subhead": "Şehir artık eğlenmiyordu.",
+        "mood": "tense",
+        "stats": [
+          { "label": "Boşanma başvurusu", "value": "4.100" },
+          { "label": "Ortalama dava süresi", "value": "9 dk" },
+          { "label": "Dürüstlüğe alışanlar", "value": "%61", "progress": 61 }
+        ]
+      },
+      "lines": [
+        {
+          "id": "line_020",
+          "speaker": "narrator",
+          "text": "Mahkemeler boşaldı. Herkes zaten suçunu kendisi söylüyordu."
+        },
+        {
+          "id": "line_021",
+          "speaker": "narrator",
+          "text": "Davalar ortalama dokuz dakika sürüyordu."
+        },
+        {
+          "id": "line_022",
+          "speaker": "narrator",
+          "text": "Ama artık kimse kimseyle akşam yemeği yemiyordu."
+        }
+      ]
+    },
+
+    {
+      "id": "sc_09",
+      "chapter": "GÜN 24 | 01:40",
+      "sceneType": "PhoneChatScene",
+      "sfx": "notification",
+      "counterValue": 9,
+      "visualData": {
+        "headline": "Selin",
+        "subhead": "son görülme: iki yıl önce",
+        "mood": "emotional",
+        "messages": [
+          { "sender": "other", "text": "Seni hâlâ özlüyorum.", "time": "01:40" },
+          { "sender": "me", "text": "Ben de. Ama geri dönmeyeceğim.", "time": "01:41" },
+          { "sender": "other", "text": "Biliyorum. Sormak zorundaydım.", "time": "01:41" }
+        ]
+      },
+      "lines": [
+        {
+          "id": "line_023",
+          "speaker": "narrator",
+          "text": "Yirmi dördüncü gecede iki yıllık bir soru nihayet cevap buldu."
+        }
+      ]
+    },
+
+    {
+      "id": "sc_10",
+      "chapter": "GÜN 30",
+      "sceneType": "ChapterCard",
+      "sfx": "glitch",
+      "counterValue": 4,
+      "visualData": {
+        "headline": "SON GÜN",
+        "subhead": "Kural kalktı. Fark eden olmadı.",
+        "mood": "emotional"
+      },
+      "lines": [
+        {
+          "id": "line_024",
+          "speaker": "narrator",
+          "text": "Otuzuncu günün sabahında kural sessizce kalktı."
+        },
+        {
+          "id": "line_025",
+          "speaker": "narrator",
+          "text": "Şehir bunu üç gün boyunca fark etmedi."
+        }
+      ]
+    },
+
+    {
+      "id": "sc_11",
+      "chapter": "GÜN 30 | 20:00",
+      "sceneType": "VectorCharacterScene",
+      "sfx": "door_bell",
+      "counterValue": 1,
+      "visualData": {
+        "headline": "kapıyı çalan tek kişi",
+        "mood": "emotional",
+        "characterAction": "talking"
+      },
+      "lines": [
+        {
+          "id": "line_026",
+          "speaker": "narrator",
+          "text": "Kerem'in bir arkadaşı kalmıştı. Akşam kapıyı o çaldı."
+        },
+        {
+          "id": "line_027",
+          "speaker": "protagonist",
+          "text": "Otuz gün boyunca bana tek bir güzel yalan söylemedin."
+        },
+        {
+          "id": "line_028",
+          "speaker": "side_char",
+          "text": "Söylemem gerekmedi. Fark ettin mi?"
+        },
+        {
+          "id": "line_029",
+          "speaker": "protagonist",
+          "text": "Yeni fark ettim. Otuz gün sürdü."
+        }
+      ]
+    },
+
+    {
+      "id": "sc_12",
+      "chapter": "GÜN 30 | 23:59",
+      "sceneType": "DataReportScene",
+      "sfx": "counter_up",
+      "counterValue": 2,
+      "visualData": {
+        "headline": "Otuz Günün Sonu",
+        "subhead": "Sayılar kapanıyor.",
+        "mood": "emotional",
+        "stats": [
+          { "label": "Kaybedilen arkadaş", "value": "40" },
+          { "label": "Kalan arkadaş", "value": "1" },
+          { "label": "Gerçek olan", "value": "%100", "progress": 100 }
+        ]
+      },
+      "lines": [
+        {
+          "id": "line_030",
+          "speaker": "narrator",
+          "text": "Kerem kırk arkadaşını kaybetti. Bir tane kazandı."
+        },
+        {
+          "id": "line_031",
+          "speaker": "narrator",
+          "text": "Hangisinin daha kalabalık olduğunu bilmiyoruz."
+        }
+      ]
+    },
+
+    {
+      "id": "sc_13",
+      "chapter": "SORU",
+      "sceneType": "ChapterCard",
+      "sfx": "none",
+      "counterValue": 2,
+      "visualData": {
+        "headline": "SEN KALIR MIYDIN?",
+        "subhead": "A: Kalırdım.   B: İlk otobüse binerdim.",
+        "mood": "absurd"
+      },
+      "lines": [
+        {
+          "id": "line_032",
+          "speaker": "narrator",
+          "text": "Sen bu şehirde kalır mıydın, yoksa ilk otobüse mi binerdin?"
+        },
+        {
+          "id": "line_033",
+          "speaker": "narrator",
+          "text": "Cevabını yorumlara yaz: A ya da B."
+        }
+      ]
+    }
+  ]
+}

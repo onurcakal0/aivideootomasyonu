@@ -1,0 +1,556 @@
+{
+  "title": "SAPMA #1 — 08:14 Metrosuna Binme",
+  "slug": "sapma-1",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "voiceModelId": "eleven_v3",
+  "speakers": [
+    {
+      "id": "protagonist",
+      "name": "Ben",
+      "voiceId": "6lyzNsM2e0qlPBVWEbqF",
+      "tone": "neutral"
+    },
+    {
+      "id": "system",
+      "name": "SAPMA",
+      "voiceId": "LvFxTamtOiqhqMaPwk9Z",
+      "tone": "ai"
+    }
+  ],
+  "hud": {
+    "enabled": true,
+    "counter": {
+      "label": "SAPMA",
+      "initialValue": 0,
+      "prefix": "%",
+      "tone": "warning"
+    },
+    "events": [
+      {
+        "afterLine": "l06",
+        "value": 3,
+        "tone": "warning",
+        "sfx": "counter-down.wav",
+        "note": "+3"
+      },
+      {
+        "afterLine": "l08",
+        "value": 11,
+        "tone": "warning",
+        "sfx": "counter-down.wav",
+        "note": "+8"
+      },
+      {
+        "afterLine": "l10",
+        "value": 41,
+        "tone": "warning",
+        "sfx": "counter-down.wav",
+        "note": "+30"
+      }
+    ]
+  },
+  "subtitles": {
+    "enabled": true,
+    "maxCharsPerChunk": 42
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "leadInFrames": 4,
+      "breathFrames": 4,
+      "dayLabel": "GÜN 1 | 07:42",
+      "lines": [
+        {
+          "id": "l01",
+          "speaker": "protagonist",
+          "text": "Saat yedi kırk iki. Telefon kendi kendine açıldı.",
+          "stylePrompt": "nefes nefese, yeni uyanmış",
+          "sfx": "notify.wav",
+          "padAfterFrames": 3
+        }
+      ],
+      "location": "Bedroom",
+      "timeOfDay": "morning",
+      "atmosphere": "screen_glow",
+      "cameraMove": "dramatic_push",
+      "characterPose": "sleeping",
+      "floatingUi": [
+        {
+          "kind": "notification",
+          "title": "07:42",
+          "text": "08:14 METROSUNA BİNME.",
+          "tone": "accent",
+          "afterLine": "l01"
+        }
+      ],
+      "sceneType": "CinematicLocationScene",
+      "character": {
+        "skin": "#E8C4A2",
+        "hair": "#1F2937",
+        "shirt": "#8B5CF6",
+        "mood": "tired",
+        "glasses": false,
+        "offsetX": 0,
+        "scale": 1,
+        "pose": "sleeping"
+      },
+      "speakerId": "protagonist"
+    },
+    {
+      "id": "s02",
+      "leadInFrames": 4,
+      "breathFrames": 4,
+      "dayLabel": "GÜN 1 | 07:42",
+      "lines": [
+        {
+          "id": "s02_msg_01",
+          "speaker": "protagonist",
+          "text": "08:14 METROSUNA BİNME.",
+          "side": "left",
+          "sfx": "notify.wav",
+          "silent": true,
+          "subtitle": false,
+          "typingFrames": 12
+        },
+        {
+          "id": "s02_msg_02",
+          "speaker": "protagonist",
+          "text": "sen kimsin",
+          "side": "right",
+          "silent": true,
+          "subtitle": false,
+          "typingFrames": 10
+        },
+        {
+          "id": "s02_msg_03",
+          "speaker": "protagonist",
+          "text": "Silinemez.",
+          "side": "left",
+          "sfx": "notify.wav",
+          "silent": true,
+          "subtitle": false,
+          "typingFrames": 12
+        },
+        {
+          "id": "l02",
+          "speaker": "protagonist",
+          "text": "Tek bir bildirim. Silinmiyor, uygulaması da yok.",
+          "stylePrompt": "kısık, inanmaz",
+          "bubble": false,
+          "padAfterFrames": 3
+        }
+      ],
+      "sceneType": "PhoneChatScene",
+      "device": "phone",
+      "contactName": "BİLİNMEYEN",
+      "contactStatus": "silinemez",
+      "mySpeaker": "protagonist",
+      "appName": "SAPMA"
+    },
+    {
+      "id": "s03",
+      "leadInFrames": 6,
+      "breathFrames": 5,
+      "dayLabel": "GÜN 1 | 07:43",
+      "lines": [
+        {
+          "id": "l03",
+          "speaker": "protagonist",
+          "text": "Altında bir sayaç var. Sapma: yüzde sıfır.",
+          "stylePrompt": "düz, tedirgin",
+          "sfx": "counter-pop.wav",
+          "padAfterFrames": 3
+        }
+      ],
+      "sceneType": "DataReportScene",
+      "title": "SAPMA",
+      "subtitle": "GÜN 1 | 07:43",
+      "stats": [
+        {
+          "label": "Sapma",
+          "value": "%0",
+          "tone": "warning"
+        },
+        {
+          "label": "Uyarı",
+          "value": "1",
+          "tone": "warning"
+        }
+      ],
+      "progress": {
+        "label": "SAPMA",
+        "percent": 0,
+        "tone": "warning"
+      },
+      "bullets": [
+        "Kaynak bilinmiyor",
+        "Bildirim silinemiyor"
+      ]
+    },
+    {
+      "id": "s04",
+      "leadInFrames": 6,
+      "breathFrames": 5,
+      "dayLabel": "GÜN 1 | 07:55",
+      "lines": [
+        {
+          "id": "l04",
+          "speaker": "protagonist",
+          "text": "O metroya hiç binmedim. Nereden biliyor?",
+          "stylePrompt": "fısıltıya yakın",
+          "sfx": "heartbeat.wav",
+          "padAfterFrames": 3
+        }
+      ],
+      "location": "Bedroom",
+      "timeOfDay": "morning",
+      "atmosphere": "dust_motes",
+      "cameraMove": "slow_zoom_in",
+      "characterPose": "sitting_bed",
+      "floatingUi": [
+        {
+          "kind": "thought",
+          "text": "O metroya hiç binmedim.",
+          "tone": "accent",
+          "afterLine": "l04"
+        }
+      ],
+      "sceneType": "CinematicLocationScene",
+      "character": {
+        "skin": "#E8C4A2",
+        "hair": "#1F2937",
+        "shirt": "#8B5CF6",
+        "mood": "tired",
+        "glasses": false,
+        "offsetX": 0,
+        "scale": 1,
+        "pose": "sitting_bed"
+      },
+      "speakerId": "protagonist"
+    },
+    {
+      "id": "s05",
+      "leadInFrames": 6,
+      "breathFrames": 6,
+      "dayLabel": "GÜN 1 | 08:02",
+      "lines": [
+        {
+          "id": "l05",
+          "speaker": "protagonist",
+          "text": "Yine de yürüdüm. Sadece bir sabah, dedim.",
+          "stylePrompt": "kararsız",
+          "padAfterFrames": 3
+        }
+      ],
+      "location": "HomeExterior",
+      "timeOfDay": "morning",
+      "atmosphere": "city_fog",
+      "cameraMove": "pan_right",
+      "characterPose": "standing",
+      "sceneType": "CinematicLocationScene",
+      "character": {
+        "skin": "#E8C4A2",
+        "hair": "#1F2937",
+        "shirt": "#8B5CF6",
+        "mood": "tense",
+        "glasses": false,
+        "offsetX": 0,
+        "scale": 1,
+        "pose": "standing"
+      },
+      "speakerId": "protagonist"
+    },
+    {
+      "id": "s06",
+      "leadInFrames": 6,
+      "breathFrames": 6,
+      "dayLabel": "GÜN 1 | 08:11",
+      "lines": [
+        {
+          "id": "l06",
+          "speaker": "protagonist",
+          "text": "Durağı geçerken sayaç kıpırdadı. Yüzde üç.",
+          "stylePrompt": "yürürken, nefesli",
+          "sfx": "counter-pop.wav",
+          "padAfterFrames": 3
+        }
+      ],
+      "location": "Street",
+      "timeOfDay": "morning",
+      "atmosphere": "city_fog",
+      "cameraMove": "pan_left",
+      "characterPose": "walking",
+      "floatingUi": [
+        {
+          "kind": "stat",
+          "title": "SAPMA",
+          "text": "%3",
+          "tone": "accent",
+          "afterLine": "l06"
+        }
+      ],
+      "sceneType": "CinematicLocationScene",
+      "character": {
+        "skin": "#E8C4A2",
+        "hair": "#1F2937",
+        "shirt": "#8B5CF6",
+        "mood": "tense",
+        "glasses": false,
+        "offsetX": 0,
+        "scale": 1,
+        "pose": "walking"
+      },
+      "speakerId": "protagonist"
+    },
+    {
+      "id": "s07",
+      "leadInFrames": 6,
+      "breathFrames": 6,
+      "dayLabel": "GÜN 1 | 08:14",
+      "lines": [
+        {
+          "id": "l07",
+          "speaker": "protagonist",
+          "text": "Kafede oturdum. Metro sekiz on dörtte geçti.",
+          "stylePrompt": "sakin ama gergin",
+          "sfx": "train-door.wav",
+          "padAfterFrames": 3
+        }
+      ],
+      "location": "TransitCafe",
+      "locationVariant": "cafe",
+      "timeOfDay": "morning",
+      "atmosphere": "none",
+      "cameraMove": "static",
+      "characterPose": "sitting_desk",
+      "sceneType": "CinematicLocationScene",
+      "character": {
+        "skin": "#E8C4A2",
+        "hair": "#1F2937",
+        "shirt": "#8B5CF6",
+        "mood": "tense",
+        "glasses": false,
+        "offsetX": 0,
+        "scale": 1,
+        "pose": "sitting_desk"
+      },
+      "speakerId": "protagonist"
+    },
+    {
+      "id": "s08",
+      "leadInFrames": 6,
+      "breathFrames": 6,
+      "dayLabel": "GÜN 1 | 09:30",
+      "lines": [
+        {
+          "id": "l08",
+          "speaker": "protagonist",
+          "text": "Ofise kimse gelmedi. Toplantı iptal olmuş.",
+          "stylePrompt": "şaşkın",
+          "sfx": "counter-pop.wav",
+          "padAfterFrames": 3
+        }
+      ],
+      "location": "Office",
+      "timeOfDay": "day",
+      "atmosphere": "screen_glow",
+      "cameraMove": "slow_zoom_in",
+      "characterPose": "sitting_desk",
+      "floatingUi": [
+        {
+          "kind": "notification",
+          "title": "Takvim",
+          "text": "Toplantı iptal edildi.",
+          "tone": "accent",
+          "afterLine": "l08"
+        }
+      ],
+      "sceneType": "CinematicLocationScene",
+      "character": {
+        "skin": "#E8C4A2",
+        "hair": "#1F2937",
+        "shirt": "#8B5CF6",
+        "mood": "tense",
+        "glasses": false,
+        "offsetX": 0,
+        "scale": 1,
+        "pose": "sitting_desk"
+      },
+      "speakerId": "protagonist"
+    },
+    {
+      "id": "s09",
+      "leadInFrames": 6,
+      "breathFrames": 6,
+      "dayLabel": "GÜN 1 | 09:31",
+      "lines": [
+        {
+          "id": "l09",
+          "speaker": "protagonist",
+          "text": "Sapma yüzde on bir. Sebebi bendim.",
+          "stylePrompt": "düz, ürkmüş",
+          "sfx": "counter-pop.wav",
+          "padAfterFrames": 3
+        }
+      ],
+      "sceneType": "DataReportScene",
+      "title": "SAPMA ARTIYOR",
+      "subtitle": "GÜN 1 | 09:31",
+      "stats": [
+        {
+          "label": "Sapma",
+          "value": "%11",
+          "tone": "warning"
+        },
+        {
+          "label": "Etkilenen",
+          "value": "1.400",
+          "tone": "warning"
+        }
+      ],
+      "progress": {
+        "label": "SAPMA",
+        "percent": 11,
+        "tone": "warning"
+      },
+      "bullets": [
+        "Sebep: tek bir binilmeyen tren"
+      ]
+    },
+    {
+      "id": "s10",
+      "leadInFrames": 8,
+      "breathFrames": 7,
+      "dayLabel": "GÜN 1 | 19:40",
+      "lines": [
+        {
+          "id": "l10",
+          "speaker": "protagonist",
+          "text": "Akşam haberlerde: sekiz on dört seferi hiç kalkmamış.",
+          "stylePrompt": "donuk, inanamayan",
+          "sfx": "glitch.wav",
+          "padAfterFrames": 3
+        }
+      ],
+      "location": "CitySkyline",
+      "timeOfDay": "sunset",
+      "atmosphere": "city_fog",
+      "cameraMove": "dramatic_push",
+      "characterPose": "shocked",
+      "floatingUi": [
+        {
+          "kind": "notification",
+          "title": "SON DAKİKA",
+          "text": "08:14 seferi bugün hiç kalkmadı.",
+          "tone": "accent",
+          "afterLine": "l10"
+        }
+      ],
+      "sceneType": "CinematicLocationScene",
+      "character": {
+        "skin": "#E8C4A2",
+        "hair": "#1F2937",
+        "shirt": "#8B5CF6",
+        "mood": "tense",
+        "glasses": false,
+        "offsetX": 0,
+        "scale": 1,
+        "pose": "shocked"
+      },
+      "speakerId": "protagonist"
+    },
+    {
+      "id": "s11",
+      "leadInFrames": 8,
+      "breathFrames": 7,
+      "dayLabel": "GÜN 1 | 19:41",
+      "lines": [
+        {
+          "id": "s11_msg_01",
+          "speaker": "protagonist",
+          "text": "KAYIP YOLCU LİSTESİ",
+          "side": "left",
+          "sfx": "notify.wav",
+          "silent": true,
+          "subtitle": false,
+          "typingFrames": 12
+        },
+        {
+          "id": "s11_msg_02",
+          "speaker": "protagonist",
+          "text": "1. ... (sen)",
+          "side": "left",
+          "sfx": "notify.wav",
+          "silent": true,
+          "subtitle": false,
+          "typingFrames": 12
+        },
+        {
+          "id": "l11",
+          "speaker": "protagonist",
+          "text": "Kayıp yolcu listesinde tek isim vardı. Benimki.",
+          "stylePrompt": "kırılgan",
+          "bubble": false,
+          "padAfterFrames": 3
+        }
+      ],
+      "sceneType": "PhoneChatScene",
+      "device": "phone",
+      "contactName": "BİLİNMEYEN",
+      "contactStatus": "silinemez",
+      "mySpeaker": "protagonist",
+      "appName": "SAPMA"
+    },
+    {
+      "id": "s12",
+      "leadInFrames": 8,
+      "breathFrames": 14,
+      "dayLabel": "GÜN 2 | 07:41",
+      "lines": [
+        {
+          "id": "l12",
+          "speaker": "protagonist",
+          "text": "Yarın yedi kırk ikide ikinci uyarı gelecek.",
+          "stylePrompt": "alçak, kararlı",
+          "sfx": "notify.wav",
+          "padAfterFrames": 3
+        },
+        {
+          "id": "l13",
+          "speaker": "protagonist",
+          "text": "Uyayım mı, karşı mı koyayım? A yaz ya da B.",
+          "stylePrompt": "doğrudan izleyiciye",
+          "padAfterFrames": 3
+        }
+      ],
+      "location": "Bedroom",
+      "timeOfDay": "night",
+      "atmosphere": "screen_glow",
+      "cameraMove": "slow_zoom_out",
+      "characterPose": "sitting_bed",
+      "floatingUi": [
+        {
+          "kind": "notification",
+          "title": "07:41",
+          "text": "Yeni uyarı hazırlanıyor...",
+          "tone": "accent",
+          "afterLine": "l12"
+        }
+      ],
+      "sceneType": "CinematicLocationScene",
+      "character": {
+        "skin": "#E8C4A2",
+        "hair": "#1F2937",
+        "shirt": "#8B5CF6",
+        "mood": "tired",
+        "glasses": false,
+        "offsetX": 0,
+        "scale": 1,
+        "pose": "sitting_bed"
+      },
+      "speakerId": "protagonist"
+    }
+  ]
+}

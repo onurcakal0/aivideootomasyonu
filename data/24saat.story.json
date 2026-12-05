@@ -1,0 +1,572 @@
+{
+  "meta": {
+    "seriesName": "24 SAAT",
+    "episodeNumber": 1,
+    "title": "Hesapta Bir Milyon Var",
+    "format": "9:16",
+    "fps": 30,
+    "theme": "daylight_clean",
+    "counterLabel": "KALAN",
+    "secondaryCounterLabel": "SÜRE",
+    "pacingScale": 0.3
+  },
+  "cast": {
+    "protagonist": {
+      "name": "Mert",
+      "silhouette": "slim",
+      "skinTone": "medium",
+      "hairStyle": "messy",
+      "hairColor": "#1F2937",
+      "outfit": "hoodie",
+      "outfitColor": "#2563EB",
+      "accessory": "none"
+    },
+    "realtor": {
+      "name": "Emlakçı",
+      "silhouette": "broad",
+      "skinTone": "light",
+      "hairStyle": "short",
+      "hairColor": "#4B5563",
+      "outfit": "suit",
+      "outfitColor": "#111827",
+      "accessory": "glasses"
+    },
+    "jeweler": {
+      "name": "Kuyumcu",
+      "silhouette": "elderly",
+      "skinTone": "medium",
+      "hairStyle": "bald",
+      "hairColor": "#9CA3AF",
+      "outfit": "coat",
+      "outfitColor": "#374151",
+      "accessory": "glasses"
+    },
+    "barista": {
+      "name": "Barista",
+      "silhouette": "tall",
+      "skinTone": "tan",
+      "hairStyle": "bun",
+      "hairColor": "#3B2314",
+      "outfit": "tshirt",
+      "outfitColor": "#0F766E",
+      "accessory": "none",
+      "voice": "zeynep"
+    }
+  },
+  "storyMemory": {
+    "currentDay": 1,
+    "endingCounterValue": "$996,915",
+    "endingTimeLeft": "05:14:22",
+    "endingCharacterOpacity": 0.82,
+    "keyEventsSoFar": [
+      "Sabah 06:00'da hesaba bir milyon dolar yattı.",
+      "Ev, araba ve online sipariş bekleme sürelerine takıldı.",
+      "Kuyumcuda günlük kart limiti doldu.",
+      "Gece kalan tutar $996,915.",
+      "İpucu geldi: kaybetmek de sayılıyor."
+    ],
+    "activeTask": "Gün 1'in son beş saatinde parayı kaybetmenin yolunu bul.",
+    "openMysteries": [
+      "Parayı kim gönderdi ve neden kaybetmek de sayılıyor?"
+    ],
+    "nextEpisodeHook": "Mert tüm parayı tek bir yabancının masasına koyuyor."
+  },
+  "scenes": [
+    {
+      "id": "sc_01",
+      "beat": "hook_0_3s",
+      "chapter": "GÜN 01 | 06:00",
+      "sceneType": "CinematicLocationScene",
+      "sfx": "notification",
+      "counterValue": "$1,000,000",
+      "counterStatus": "neutral",
+      "timeLeft": "23:59:59",
+      "panicLevel": 0.0,
+      "visualData": {
+        "location": "bedroom",
+        "timeOfDay": "morning",
+        "atmosphere": "dust_motes",
+        "cameraMove": "dramatic_push",
+        "characterOpacity": 1.0,
+        "characters": [
+          {
+            "castId": "protagonist",
+            "position": "center",
+            "facing": "right",
+            "pose": "holding_object",
+            "expression": "shocked"
+          }
+        ],
+        "floatingUi": {
+          "type": "notification",
+          "title": "BANKA",
+          "body": "+$1,000,000"
+        }
+      },
+      "lines": [
+        {
+          "id": "line_001",
+          "speaker": "protagonist",
+          "stylePrompt": "şaşkın, hızlı, nefes nefese",
+          "text": "Hesabımda bir milyon dolar var!"
+        }
+      ]
+    },
+    {
+      "id": "sc_02",
+      "beat": "bridge_3_8s",
+      "chapter": "GÜN 01 | 06:01",
+      "sceneType": "PhoneChatScene",
+      "sfx": "notification",
+      "counterValue": "$1,000,000",
+      "counterStatus": "neutral",
+      "timeLeft": "23:58:41",
+      "panicLevel": 0.1,
+      "visualData": {
+        "timeOfDay": "morning",
+        "uiStyle": "bank_app",
+        "contactName": "Hesabım",
+        "contactStatus": "Kullanılabilir bakiye",
+        "amount": "$1,000,000",
+        "messages": [
+          {
+            "sender": "other",
+            "text": "Gelen +$1,000,000"
+          },
+          {
+            "sender": "other",
+            "text": "Harcanmayan yarın borç!"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "id": "line_002",
+          "speaker": "protagonist",
+          "stylePrompt": "gergin, net, hızlı",
+          "text": "Yarına kadar harcamazsam, hepsi borç yazılacak."
+        }
+      ]
+    },
+    {
+      "id": "sc_03",
+      "beat": "escalation",
+      "chapter": "GÜN 01 | 09:10",
+      "sceneType": "CinematicLocationScene",
+      "sfx": "city_ambience",
+      "counterValue": "$1,000,000",
+      "counterStatus": "neutral",
+      "timeLeft": "20:50:00",
+      "panicLevel": 0.15,
+      "visualData": {
+        "location": "office",
+        "timeOfDay": "day",
+        "cameraMove": "slow_zoom_in",
+        "characters": [
+          {
+            "castId": "protagonist",
+            "position": "left",
+            "facing": "right",
+            "pose": "pointing",
+            "expression": "smirk"
+          },
+          {
+            "castId": "realtor",
+            "position": "right",
+            "facing": "left",
+            "pose": "holding_object",
+            "expression": "neutral"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "id": "line_003",
+          "speaker": "protagonist",
+          "stylePrompt": "heyecanlı, emir verir gibi",
+          "text": "Bu evi hemen alıyorum."
+        },
+        {
+          "id": "line_004",
+          "speaker": "realtor",
+          "stylePrompt": "sakin, umursamaz",
+          "text": "Tapu iki ay sürer. Noter de dolu."
+        }
+      ]
+    },
+    {
+      "id": "sc_04",
+      "beat": "escalation",
+      "chapter": "GÜN 01 | 11:30",
+      "sceneType": "ComicGridScene",
+      "sfx": "counter_down",
+      "counterValue": "$1,000,000",
+      "counterStatus": "red",
+      "timeLeft": "18:30:00",
+      "panicLevel": 0.3,
+      "visualData": {
+        "comicPanels": [
+          {
+            "location": "office",
+            "timeOfDay": "day",
+            "caption": "EMLAK",
+            "badge": "TAPU: 2 AY",
+            "characters": [
+              {
+                "castId": "realtor",
+                "position": "right",
+                "facing": "left",
+                "pose": "standing",
+                "expression": "neutral"
+              },
+              {
+                "castId": "protagonist",
+                "position": "left",
+                "facing": "right",
+                "pose": "standing",
+                "expression": "worried"
+              }
+            ]
+          },
+          {
+            "location": "street",
+            "timeOfDay": "day",
+            "caption": "OTO GALERİ",
+            "badge": "ONAY: 48 SAAT",
+            "characters": [
+              {
+                "castId": "protagonist",
+                "position": "center",
+                "facing": "right",
+                "pose": "standing",
+                "expression": "angry"
+              }
+            ]
+          },
+          {
+            "location": "living_room",
+            "timeOfDay": "day",
+            "caption": "ONLINE SEPET",
+            "badge": "KARGO: 3 GÜN",
+            "characters": [
+              {
+                "castId": "protagonist",
+                "position": "center",
+                "facing": "left",
+                "pose": "holding_object",
+                "expression": "tired"
+              }
+            ]
+          }
+        ]
+      },
+      "lines": [
+        {
+          "id": "line_005",
+          "speaker": "protagonist",
+          "stylePrompt": "hızlı montaj tonu",
+          "text": "Ev, iki ay."
+        },
+        {
+          "id": "line_006",
+          "speaker": "protagonist",
+          "stylePrompt": "hızlı, sinirli",
+          "text": "Araba, kırk sekiz saat."
+        },
+        {
+          "id": "line_007",
+          "speaker": "protagonist",
+          "stylePrompt": "bıkkın, hızlı",
+          "text": "Kargo, üç gün."
+        }
+      ]
+    },
+    {
+      "id": "sc_05",
+      "beat": "escalation",
+      "chapter": "GÜN 01 | 14:55",
+      "sceneType": "CinematicLocationScene",
+      "sfx": "cash_register",
+      "counterValue": "$997,200",
+      "counterStatus": "green",
+      "timeLeft": "15:05:00",
+      "panicLevel": 0.35,
+      "visualData": {
+        "location": "market_aisle",
+        "variant": "checkout",
+        "timeOfDay": "day",
+        "cameraMove": "pan_right",
+        "characters": [
+          {
+            "castId": "protagonist",
+            "position": "left",
+            "facing": "right",
+            "pose": "pointing",
+            "expression": "smirk"
+          },
+          {
+            "castId": "jeweler",
+            "position": "right",
+            "facing": "left",
+            "pose": "holding_object",
+            "expression": "neutral"
+          }
+        ],
+        "floatingUi": {
+          "type": "price_tag",
+          "title": "YÜZÜK",
+          "body": "-$2,800"
+        }
+      },
+      "lines": [
+        {
+          "id": "line_008",
+          "speaker": "protagonist",
+          "stylePrompt": "umutlu, hızlı",
+          "text": "Yüzük geçti. Sırada dev kolye var."
+        },
+        {
+          "id": "line_016",
+          "speaker": "jeweler",
+          "stylePrompt": "keyifli",
+          "text": "Hayırlı olsun."
+        }
+      ]
+    },
+    {
+      "id": "sc_06",
+      "beat": "escalation",
+      "chapter": "GÜN 01 | 14:58",
+      "sceneType": "ArtifactFocusScene",
+      "sfx": "card_declined",
+      "counterValue": "$997,200",
+      "counterStatus": "red",
+      "timeLeft": "15:02:00",
+      "panicLevel": 0.45,
+      "visualData": {
+        "timeOfDay": "day",
+        "surface": "hand",
+        "artifact": {
+          "variant": "receipt_bill",
+          "header": "POS · RED",
+          "lines": [
+            "KUYUMCU  14:58",
+            "KOLYE     $640,000",
+            "GÜNLÜK LİMİT AŞILDI — RED"
+          ],
+          "highlightText": "GÜNLÜK LİMİT AŞILDI — RED"
+        }
+      },
+      "lines": [
+        {
+          "id": "line_009",
+          "speaker": "jeweler",
+          "stylePrompt": "soğuk, net",
+          "text": "Üzgünüm. Günlük limit aşıldı."
+        }
+      ]
+    },
+    {
+      "id": "sc_07",
+      "beat": "escalation",
+      "chapter": "GÜN 01 | 19:40",
+      "sceneType": "SplitContrastScene",
+      "sfx": "paper_rustle",
+      "counterValue": "$996,915",
+      "counterStatus": "red",
+      "timeLeft": "10:20:00",
+      "panicLevel": 0.55,
+      "visualData": {
+        "timeOfDay": "sunset",
+        "splitContrast": {
+          "topLabel": "HAYAL",
+          "topLocation": "rooftop",
+          "topBadge": "$900,000 PARTİ",
+          "topCharacters": [
+            {
+              "castId": "protagonist",
+              "position": "center",
+              "facing": "right",
+              "pose": "pointing",
+              "expression": "smirk"
+            }
+          ],
+          "bottomLabel": "GERÇEK",
+          "bottomLocation": "transit_cafe",
+          "bottomBadge": "$200 + $85",
+          "bottomCharacters": [
+            {
+              "castId": "protagonist",
+              "position": "left",
+              "facing": "right",
+              "pose": "sitting",
+              "expression": "tired"
+            },
+            {
+              "castId": "barista",
+              "position": "right",
+              "facing": "left",
+              "pose": "holding_object",
+              "expression": "neutral"
+            }
+          ]
+        }
+      },
+      "lines": [
+        {
+          "id": "line_010",
+          "speaker": "protagonist",
+          "stylePrompt": "ironik, yorgun",
+          "text": "Hayalim dev bir parti."
+        },
+        {
+          "id": "line_011",
+          "speaker": "barista",
+          "stylePrompt": "neşeli, gündelik",
+          "text": "Yemek iki yüz, fatura seksen beş dolar."
+        }
+      ]
+    },
+    {
+      "id": "sc_08",
+      "beat": "twist",
+      "chapter": "GÜN 01 | 23:12",
+      "sceneType": "PureStoryScene",
+      "sfx": "heartbeat",
+      "counterValue": "$996,915",
+      "counterStatus": "red",
+      "timeLeft": "06:48:00",
+      "panicLevel": 0.7,
+      "visualData": {
+        "location": "bedroom",
+        "timeOfDay": "night",
+        "atmosphere": "screen_glow",
+        "cameraMove": "slow_zoom_in",
+        "characterOpacity": 0.82,
+        "characters": [
+          {
+            "castId": "protagonist",
+            "position": "center",
+            "facing": "right",
+            "pose": "sitting",
+            "expression": "tired"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "id": "line_012",
+          "speaker": "protagonist",
+          "stylePrompt": "bitkin, kısık",
+          "text": "Gece oldu. Bakiyem hâlâ dokuz yüz doksan altı bin dokuz yüz on beş dolar."
+        }
+      ]
+    },
+    {
+      "id": "sc_09",
+      "beat": "twist",
+      "chapter": "GÜN 01 | 23:40",
+      "sceneType": "PureStoryScene",
+      "sfx": "none",
+      "counterValue": "$996,915",
+      "counterStatus": "red",
+      "timeLeft": "06:20:00",
+      "panicLevel": 0.75,
+      "visualData": {
+        "location": "city_skyline",
+        "timeOfDay": "night",
+        "atmosphere": "city_fog",
+        "cameraMove": "slow_zoom_out",
+        "characterOpacity": 0.82,
+        "characters": [
+          {
+            "castId": "protagonist",
+            "position": "center",
+            "facing": "left",
+            "pose": "turning_back",
+            "expression": "worried"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "id": "line_013",
+          "speaker": "protagonist",
+          "stylePrompt": "fark etmiş, ürkmüş",
+          "text": "Herkes yarın gel diyor. Sistem bu parayı harcatmamak için kurulmuş."
+        }
+      ]
+    },
+    {
+      "id": "sc_10",
+      "beat": "cliffhanger",
+      "chapter": "GÜN 02 | 00:45",
+      "sceneType": "DataReportScene",
+      "sfx": "counter_down",
+      "counterValue": "$996,915",
+      "counterStatus": "red",
+      "timeLeft": "05:14:22",
+      "panicLevel": 0.85,
+      "visualData": {
+        "timeOfDay": "night",
+        "headline": "YENİ STRATEJİ",
+        "stats": [
+          {
+            "label": "Kalan",
+            "value": "$996,915"
+          },
+          {
+            "label": "Süre",
+            "value": "05:14:22"
+          }
+        ],
+        "bullets": [
+          "İpucu: Harcamak zorunda değilsin",
+          "Kaybetmen de sayılır"
+        ]
+      },
+      "lines": [
+        {
+          "id": "line_014",
+          "speaker": "protagonist",
+          "stylePrompt": "şaşkın, yavaşlayan",
+          "text": "Bir ipucu geldi. Harcamak zorunda değilsin. Kaybetmen de sayılır."
+        }
+      ]
+    },
+    {
+      "id": "sc_11",
+      "beat": "cliffhanger",
+      "chapter": "GÜN 02 | 00:46",
+      "sceneType": "CinematicLocationScene",
+      "sfx": "glitch",
+      "counterValue": "$996,915",
+      "counterStatus": "red",
+      "timeLeft": "05:14:10",
+      "panicLevel": 1.0,
+      "visualData": {
+        "location": "rooftop",
+        "timeOfDay": "night",
+        "cameraMove": "dramatic_push",
+        "characterOpacity": 0.82,
+        "characters": [
+          {
+            "castId": "protagonist",
+            "position": "center",
+            "facing": "right",
+            "pose": "standing",
+            "expression": "worried"
+          }
+        ]
+      },
+      "lines": [
+        {
+          "id": "line_015",
+          "speaker": "protagonist",
+          "stylePrompt": "doğrudan izleyiciye, keskin",
+          "text": "Kaybetmek de sayılıyorsa, beş saatte bir milyon doları nasıl kaybederdin?"
+        }
+      ]
+    }
+  ]
+}

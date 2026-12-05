@@ -1,0 +1,868 @@
+{
+  "title": "30 Gün Boyunca Kimse Yalan Söyleyemeseydi",
+  "slug": "30-gün-boyunca-kimse-yalan-söyleyemeseydi",
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "voiceModelId": "eleven_multilingual_v2",
+  "speakers": [
+    {
+      "id": "narrator",
+      "name": "Anlatıcı",
+      "voiceId": "JBFqnCBsd6RMkjVDRZzb",
+      "tone": "neutral"
+    },
+    {
+      "id": "protagonist",
+      "name": "Kerem",
+      "voiceId": "nPczCjzI2devNBz1zQrb",
+      "tone": "accent"
+    },
+    {
+      "id": "side_char",
+      "name": "Diğerleri",
+      "voiceId": "Xb7hH8MSUJpSbSDYk0k2",
+      "tone": "ai"
+    }
+  ],
+  "hud": {
+    "enabled": true,
+    "counter": {
+      "label": "Kalan Arkadaş",
+      "initialValue": 41,
+      "tone": "accent"
+    },
+    "events": [
+      {
+        "afterLine": "line_010",
+        "value": 38,
+        "tone": "warning",
+        "sfx": "counter-pop.wav",
+        "note": "-3",
+        "atFrame": 1334
+      },
+      {
+        "afterLine": "line_017",
+        "value": 31,
+        "tone": "warning",
+        "sfx": "counter-pop.wav",
+        "note": "-7",
+        "atFrame": 2067
+      },
+      {
+        "afterLine": "line_020",
+        "value": 17,
+        "tone": "warning",
+        "sfx": "counter-pop.wav",
+        "note": "-14",
+        "atFrame": 2422
+      },
+      {
+        "afterLine": "line_023",
+        "value": 9,
+        "tone": "warning",
+        "sfx": "counter-pop.wav",
+        "note": "-8",
+        "atFrame": 2770
+      },
+      {
+        "afterLine": "line_024",
+        "value": 4,
+        "tone": "warning",
+        "sfx": "counter-pop.wav",
+        "note": "-5",
+        "atFrame": 3078
+      },
+      {
+        "afterLine": "line_026",
+        "value": 1,
+        "tone": "warning",
+        "sfx": "counter-pop.wav",
+        "note": "-3",
+        "atFrame": 3289
+      },
+      {
+        "afterLine": "line_030",
+        "value": 2,
+        "tone": "positive",
+        "sfx": "counter-pop.wav",
+        "note": "+1",
+        "atFrame": 3671
+      }
+    ]
+  },
+  "subtitles": {
+    "enabled": true,
+    "maxCharsPerChunk": 72
+  },
+  "scenes": [
+    {
+      "id": "sc_01",
+      "dayLabel": "GÜN 03 | 09:41",
+      "lines": [
+        {
+          "id": "line_001",
+          "speaker": "narrator",
+          "text": "Kerem'in üç gündür yalan söyleyememe gibi küçük bir sorunu var.",
+          "audioSrc": "audio/line_001.mp3",
+          "speechInFrames": 107,
+          "durationInFrames": 114,
+          "startFrame": 14,
+          "absoluteStartFrame": 14
+        },
+        {
+          "id": "line_002",
+          "speaker": "side_char",
+          "text": "Peki, kendinizi beş yıl sonra nerede görüyorsunuz?",
+          "audioSrc": "audio/line_002.mp3",
+          "speechInFrames": 95,
+          "durationInFrames": 102,
+          "startFrame": 128,
+          "absoluteStartFrame": 128
+        },
+        {
+          "id": "line_003",
+          "speaker": "protagonist",
+          "text": "Burada değil. Kesinlikle burada değil.",
+          "audioSrc": "audio/line_003.mp3",
+          "speechInFrames": 72,
+          "durationInFrames": 79,
+          "startFrame": 230,
+          "absoluteStartFrame": 230
+        },
+        {
+          "id": "line_004",
+          "speaker": "side_char",
+          "text": "Anlıyorum. Ben de pazartesi istifa ediyorum.",
+          "audioSrc": "audio/line_004.mp3",
+          "speechInFrames": 82,
+          "durationInFrames": 89,
+          "startFrame": 309,
+          "absoluteStartFrame": 309
+        },
+        {
+          "id": "line_005",
+          "speaker": "narrator",
+          "text": "O gün şehirde kırk bin iş görüşmesi böyle bitti.",
+          "audioSrc": "audio/line_005.mp3",
+          "speechInFrames": 91,
+          "durationInFrames": 98,
+          "startFrame": 398,
+          "absoluteStartFrame": 398
+        }
+      ],
+      "sceneType": "SplitCallScene",
+      "title": "İş Görüşmesi — İkinci Tur",
+      "meetingCode": "ik-4821-xk",
+      "panels": [
+        {
+          "speaker": "protagonist",
+          "label": "Kerem",
+          "camera": "on",
+          "character": {
+            "skin": "#E8C4A2",
+            "hair": "#1F2937",
+            "shirt": "#8B5CF6",
+            "accent": "#FF5A5F",
+            "mood": "tense",
+            "glasses": true,
+            "offsetX": 0,
+            "scale": 1
+          }
+        },
+        {
+          "speaker": "side_char",
+          "label": "Diğerleri",
+          "camera": "off",
+          "badge": "ses"
+        }
+      ],
+      "breathFrames": 10,
+      "leadInFrames": 14,
+      "startFrame": 0,
+      "durationInFrames": 506
+    },
+    {
+      "id": "sc_02",
+      "minDurationInFrames": 90,
+      "dayLabel": "GÜN 01",
+      "hideHud": true,
+      "lines": [
+        {
+          "id": "line_006",
+          "speaker": "narrator",
+          "text": "Salı sabahı hiç kimse yalan söyleyemiyordu. Nedenini kimse bilmiyordu.",
+          "sfx": "glitch.wav",
+          "audioSrc": "audio/line_006.mp3",
+          "speechInFrames": 128,
+          "durationInFrames": 135,
+          "startFrame": 14,
+          "absoluteStartFrame": 520
+        }
+      ],
+      "sceneType": "ChapterCard",
+      "kicker": "GÜN 01",
+      "title": "KİMSE YALAN SÖYLEYEMİYOR",
+      "subtitle": "Üç gün önce, sebebi açıklanmadan, bir şehir dürüst oldu.",
+      "tone": "accent",
+      "breathFrames": 10,
+      "leadInFrames": 14,
+      "startFrame": 506,
+      "durationInFrames": 159
+    },
+    {
+      "id": "sc_03",
+      "dayLabel": "GÜN 01 | 11:20",
+      "lines": [
+        {
+          "id": "line_007",
+          "speaker": "protagonist",
+          "text": "Patronuma sunumunun berbat olduğunu söyledim. Çok güldük.",
+          "audioSrc": "audio/line_007.mp3",
+          "speechInFrames": 104,
+          "durationInFrames": 111,
+          "startFrame": 14,
+          "absoluteStartFrame": 679
+        },
+        {
+          "id": "line_008",
+          "speaker": "narrator",
+          "text": "Kerem güldü. Patronu gülmedi.",
+          "audioSrc": "audio/line_008.mp3",
+          "speechInFrames": 65,
+          "durationInFrames": 72,
+          "startFrame": 125,
+          "absoluteStartFrame": 790
+        },
+        {
+          "id": "line_009",
+          "speaker": "protagonist",
+          "text": "Sonra o da bana aynı şeyi söyledi. Haklıydı.",
+          "audioSrc": "audio/line_009.mp3",
+          "speechInFrames": 78,
+          "durationInFrames": 85,
+          "startFrame": 197,
+          "absoluteStartFrame": 862
+        }
+      ],
+      "sceneType": "VectorCharacterScene",
+      "environment": "room",
+      "characters": [
+        {
+          "name": "Kerem",
+          "skin": "#E8C4A2",
+          "hair": "#1F2937",
+          "shirt": "#8B5CF6",
+          "accent": "#FF5A5F",
+          "mood": "happy",
+          "glasses": true,
+          "offsetX": 0,
+          "scale": 1
+        }
+      ],
+      "speakerMap": {
+        "protagonist": 0
+      },
+      "caption": "ilk gün herkes bunu eğlenceli buldu",
+      "monitorText": "durum: dürüst\nfiltre: yok\ngeri alma: yok",
+      "breathFrames": 10,
+      "leadInFrames": 14,
+      "startFrame": 665,
+      "durationInFrames": 292
+    },
+    {
+      "id": "sc_04",
+      "dayLabel": "GÜN 02 | 13:05",
+      "lines": [
+        {
+          "id": "sc_04_msg_01",
+          "speaker": "side_char",
+          "text": "Bu akşam herkes müsait mi?",
+          "side": "left",
+          "sfx": "notify.wav",
+          "typingFrames": 20,
+          "audioSrc": "audio/sc_04_msg_01.mp3",
+          "speechInFrames": 49,
+          "durationInFrames": 56,
+          "startFrame": 24,
+          "absoluteStartFrame": 981
+        },
+        {
+          "id": "sc_04_msg_02",
+          "speaker": "protagonist",
+          "text": "Müsaidim ama gelmek istemiyorum.",
+          "side": "right",
+          "typingFrames": 14,
+          "audioSrc": "audio/sc_04_msg_02.mp3",
+          "speechInFrames": 61,
+          "durationInFrames": 68,
+          "startFrame": 80,
+          "absoluteStartFrame": 1037
+        },
+        {
+          "id": "sc_04_msg_03",
+          "speaker": "side_char",
+          "text": "Ben de seni çağırmak istememiştim.",
+          "side": "left",
+          "sfx": "notify.wav",
+          "typingFrames": 20,
+          "audioSrc": "audio/sc_04_msg_03.mp3",
+          "speechInFrames": 63,
+          "durationInFrames": 70,
+          "startFrame": 148,
+          "absoluteStartFrame": 1105
+        },
+        {
+          "id": "sc_04_msg_04",
+          "speaker": "side_char",
+          "text": "Bu grubu niye kurduk biz?",
+          "side": "left",
+          "sfx": "notify.wav",
+          "typingFrames": 20,
+          "audioSrc": "audio/sc_04_msg_04.mp3",
+          "speechInFrames": 46,
+          "durationInFrames": 53,
+          "startFrame": 218,
+          "absoluteStartFrame": 1175
+        }
+      ],
+      "sceneType": "PhoneChatScene",
+      "device": "phone",
+      "contactName": "Daire Grubu",
+      "contactStatus": "on dört kişi · çevrimiçi",
+      "mySpeaker": "protagonist",
+      "appName": "mesajlar",
+      "breathFrames": 10,
+      "leadInFrames": 24,
+      "startFrame": 957,
+      "durationInFrames": 281
+    },
+    {
+      "id": "sc_05",
+      "dayLabel": "GÜN 05 | 18:00",
+      "lines": [
+        {
+          "id": "line_010",
+          "speaker": "narrator",
+          "text": "Beşinci günde reklam sektörü tamamen çöktü.",
+          "sfx": "counter-pop.wav",
+          "audioSrc": "audio/line_010.mp3",
+          "speechInFrames": 82,
+          "durationInFrames": 89,
+          "startFrame": 14,
+          "absoluteStartFrame": 1252
+        },
+        {
+          "id": "line_011",
+          "speaker": "narrator",
+          "text": "Hiçbir ürün, kutusunun üstünde yazan şeyi yapmıyordu.",
+          "audioSrc": "audio/line_011.mp3",
+          "speechInFrames": 99,
+          "durationInFrames": 106,
+          "startFrame": 103,
+          "absoluteStartFrame": 1341
+        },
+        {
+          "id": "line_012",
+          "speaker": "narrator",
+          "text": "Market rafları bir gecede yarı yarıya boşaldı.",
+          "audioSrc": "audio/line_012.mp3",
+          "speechInFrames": 84,
+          "durationInFrames": 91,
+          "startFrame": 209,
+          "absoluteStartFrame": 1447
+        }
+      ],
+      "sceneType": "DataReportScene",
+      "title": "Beşinci Günün Bilançosu",
+      "subtitle": "Şehir, kendi hakkında çok şey öğrendi.",
+      "stats": [
+        {
+          "label": "Biten arkadaşlık",
+          "value": "3",
+          "tone": "accent"
+        },
+        {
+          "label": "İptal edilen randevu",
+          "value": "614",
+          "tone": "warning"
+        }
+      ],
+      "progress": {
+        "label": "Yayından kalkan reklam",
+        "percent": 96,
+        "tone": "positive"
+      },
+      "bullets": [],
+      "breathFrames": 10,
+      "leadInFrames": 14,
+      "startFrame": 1238,
+      "durationInFrames": 310
+    },
+    {
+      "id": "sc_06",
+      "dayLabel": "GÜN 09 | 10:00",
+      "lines": [
+        {
+          "id": "line_013",
+          "speaker": "side_char",
+          "text": "Açık konuşayım, bu toplantı gereksiz. Hep gereksizdi.",
+          "audioSrc": "audio/line_013.mp3",
+          "speechInFrames": 92,
+          "durationInFrames": 99,
+          "startFrame": 14,
+          "absoluteStartFrame": 1562
+        },
+        {
+          "id": "line_014",
+          "speaker": "protagonist",
+          "text": "Bunu dört yıldır biliyorduk.",
+          "audioSrc": "audio/line_014.mp3",
+          "speechInFrames": 45,
+          "durationInFrames": 52,
+          "startFrame": 113,
+          "absoluteStartFrame": 1661
+        },
+        {
+          "id": "line_015",
+          "speaker": "side_char",
+          "text": "Ben de biliyordum. Yine de devam edelim.",
+          "audioSrc": "audio/line_015.mp3",
+          "speechInFrames": 72,
+          "durationInFrames": 79,
+          "startFrame": 165,
+          "absoluteStartFrame": 1713
+        },
+        {
+          "id": "line_016",
+          "speaker": "narrator",
+          "text": "O hafta toplantılar ortalama dokuz dakikaya düştü. Kimse şikâyet etmedi.",
+          "audioSrc": "audio/line_016.mp3",
+          "speechInFrames": 145,
+          "durationInFrames": 152,
+          "startFrame": 244,
+          "absoluteStartFrame": 1792
+        }
+      ],
+      "sceneType": "SplitCallScene",
+      "title": "Haftalık Durum Toplantısı",
+      "meetingCode": "otm-9014-tr",
+      "panels": [
+        {
+          "speaker": "protagonist",
+          "label": "Kerem",
+          "camera": "on",
+          "character": {
+            "skin": "#E8C4A2",
+            "hair": "#1F2937",
+            "shirt": "#8B5CF6",
+            "accent": "#FF5A5F",
+            "mood": "neutral",
+            "glasses": true,
+            "offsetX": 0,
+            "scale": 1
+          }
+        },
+        {
+          "speaker": "side_char",
+          "label": "Diğerleri",
+          "camera": "off",
+          "badge": "ses"
+        }
+      ],
+      "breathFrames": 10,
+      "leadInFrames": 14,
+      "startFrame": 1548,
+      "durationInFrames": 406
+    },
+    {
+      "id": "sc_07",
+      "dayLabel": "GÜN 12 | 03:02",
+      "lines": [
+        {
+          "id": "line_017",
+          "speaker": "narrator",
+          "text": "On ikinci gecede Kerem kaç arkadaşı kaldığını saydı.",
+          "audioSrc": "audio/line_017.mp3",
+          "speechInFrames": 99,
+          "durationInFrames": 106,
+          "startFrame": 14,
+          "absoluteStartFrame": 1968
+        },
+        {
+          "id": "line_018",
+          "speaker": "protagonist",
+          "text": "Otuz bir. Üç hafta önce kırk birdi.",
+          "audioSrc": "audio/line_018.mp3",
+          "speechInFrames": 81,
+          "durationInFrames": 88,
+          "startFrame": 120,
+          "absoluteStartFrame": 2074
+        },
+        {
+          "id": "line_019",
+          "speaker": "narrator",
+          "text": "Hiçbiriyle kavga etmemişti. Sadece doğruyu söylemişlerdi.",
+          "audioSrc": "audio/line_019.mp3",
+          "speechInFrames": 113,
+          "durationInFrames": 120,
+          "startFrame": 208,
+          "absoluteStartFrame": 2162
+        }
+      ],
+      "sceneType": "VectorCharacterScene",
+      "environment": "night",
+      "characters": [
+        {
+          "name": "Kerem",
+          "skin": "#E8C4A2",
+          "hair": "#1F2937",
+          "shirt": "#8B5CF6",
+          "accent": "#FF5A5F",
+          "mood": "neutral",
+          "glasses": true,
+          "offsetX": 0,
+          "scale": 1
+        }
+      ],
+      "speakerMap": {
+        "protagonist": 0
+      },
+      "caption": "gece üç, kimse aramıyor",
+      "monitorText": "cevaplanmamış: 0\ngelen mesaj: 0\nson arama: 6 gün önce",
+      "breathFrames": 10,
+      "leadInFrames": 14,
+      "startFrame": 1954,
+      "durationInFrames": 338
+    },
+    {
+      "id": "sc_08",
+      "dayLabel": "GÜN 18 | 09:00",
+      "lines": [
+        {
+          "id": "line_020",
+          "speaker": "narrator",
+          "text": "Mahkemeler boşaldı. Herkes zaten suçunu kendisi söylüyordu.",
+          "sfx": "counter-pop.wav",
+          "audioSrc": "audio/line_020.mp3",
+          "speechInFrames": 116,
+          "durationInFrames": 123,
+          "startFrame": 14,
+          "absoluteStartFrame": 2306
+        },
+        {
+          "id": "line_021",
+          "speaker": "narrator",
+          "text": "Davalar ortalama dokuz dakika sürüyordu.",
+          "audioSrc": "audio/line_021.mp3",
+          "speechInFrames": 81,
+          "durationInFrames": 88,
+          "startFrame": 137,
+          "absoluteStartFrame": 2429
+        },
+        {
+          "id": "line_022",
+          "speaker": "narrator",
+          "text": "Ama artık kimse kimseyle akşam yemeği yemiyordu.",
+          "audioSrc": "audio/line_022.mp3",
+          "speechInFrames": 95,
+          "durationInFrames": 102,
+          "startFrame": 225,
+          "absoluteStartFrame": 2517
+        }
+      ],
+      "sceneType": "DataReportScene",
+      "title": "Üçüncü Hafta",
+      "subtitle": "Şehir artık eğlenmiyordu.",
+      "stats": [
+        {
+          "label": "Boşanma başvurusu",
+          "value": "4.100",
+          "tone": "accent"
+        },
+        {
+          "label": "Ortalama dava süresi",
+          "value": "9 dk",
+          "tone": "warning"
+        }
+      ],
+      "progress": {
+        "label": "Dürüstlüğe alışanlar",
+        "percent": 61,
+        "tone": "positive"
+      },
+      "bullets": [],
+      "breathFrames": 10,
+      "leadInFrames": 14,
+      "startFrame": 2292,
+      "durationInFrames": 337
+    },
+    {
+      "id": "sc_09",
+      "dayLabel": "GÜN 24 | 01:40",
+      "lines": [
+        {
+          "id": "line_023",
+          "speaker": "narrator",
+          "text": "Yirmi dördüncü gecede iki yıllık bir soru nihayet cevap buldu.",
+          "sfx": "notify.wav",
+          "subtitle": true,
+          "bubble": false,
+          "audioSrc": "audio/line_023.mp3",
+          "speechInFrames": 117,
+          "durationInFrames": 124,
+          "startFrame": 24,
+          "absoluteStartFrame": 2653
+        },
+        {
+          "id": "sc_09_msg_01",
+          "speaker": "side_char",
+          "text": "Seni hâlâ özlüyorum.",
+          "side": "left",
+          "sfx": "notify.wav",
+          "typingFrames": 20,
+          "audioSrc": "audio/sc_09_msg_01.mp3",
+          "speechInFrames": 46,
+          "durationInFrames": 53,
+          "startFrame": 148,
+          "absoluteStartFrame": 2777
+        },
+        {
+          "id": "sc_09_msg_02",
+          "speaker": "protagonist",
+          "text": "Ben de. Ama geri dönmeyeceğim.",
+          "side": "right",
+          "typingFrames": 14,
+          "audioSrc": "audio/sc_09_msg_02.mp3",
+          "speechInFrames": 60,
+          "durationInFrames": 67,
+          "startFrame": 201,
+          "absoluteStartFrame": 2830
+        },
+        {
+          "id": "sc_09_msg_03",
+          "speaker": "side_char",
+          "text": "Biliyorum. Sormak zorundaydım.",
+          "side": "left",
+          "sfx": "notify.wav",
+          "typingFrames": 20,
+          "audioSrc": "audio/sc_09_msg_03.mp3",
+          "speechInFrames": 61,
+          "durationInFrames": 68,
+          "startFrame": 268,
+          "absoluteStartFrame": 2897
+        }
+      ],
+      "sceneType": "PhoneChatScene",
+      "device": "phone",
+      "contactName": "Selin",
+      "contactStatus": "son görülme: iki yıl önce",
+      "mySpeaker": "protagonist",
+      "appName": "mesajlar",
+      "breathFrames": 10,
+      "leadInFrames": 24,
+      "startFrame": 2629,
+      "durationInFrames": 346
+    },
+    {
+      "id": "sc_10",
+      "minDurationInFrames": 90,
+      "dayLabel": "GÜN 30",
+      "hideHud": true,
+      "lines": [
+        {
+          "id": "line_024",
+          "speaker": "narrator",
+          "text": "Otuzuncu günün sabahında kural sessizce kalktı.",
+          "sfx": "glitch.wav",
+          "audioSrc": "audio/line_024.mp3",
+          "speechInFrames": 89,
+          "durationInFrames": 96,
+          "startFrame": 14,
+          "absoluteStartFrame": 2989
+        },
+        {
+          "id": "line_025",
+          "speaker": "narrator",
+          "text": "Şehir bunu üç gün boyunca fark etmedi.",
+          "audioSrc": "audio/line_025.mp3",
+          "speechInFrames": 74,
+          "durationInFrames": 81,
+          "startFrame": 110,
+          "absoluteStartFrame": 3085
+        }
+      ],
+      "sceneType": "ChapterCard",
+      "kicker": "GÜN 30",
+      "title": "SON GÜN",
+      "subtitle": "Kural kalktı. Fark eden olmadı.",
+      "tone": "positive",
+      "breathFrames": 10,
+      "leadInFrames": 14,
+      "startFrame": 2975,
+      "durationInFrames": 201
+    },
+    {
+      "id": "sc_11",
+      "dayLabel": "GÜN 30 | 20:00",
+      "lines": [
+        {
+          "id": "line_026",
+          "speaker": "narrator",
+          "text": "Kerem'in bir arkadaşı kalmıştı. Akşam kapıyı o çaldı.",
+          "sfx": "door-bell.wav",
+          "audioSrc": "audio/line_026.mp3",
+          "speechInFrames": 99,
+          "durationInFrames": 106,
+          "startFrame": 14,
+          "absoluteStartFrame": 3190
+        },
+        {
+          "id": "line_027",
+          "speaker": "protagonist",
+          "text": "Otuz gün boyunca bana tek bir güzel yalan söylemedin.",
+          "audioSrc": "audio/line_027.mp3",
+          "speechInFrames": 99,
+          "durationInFrames": 106,
+          "startFrame": 120,
+          "absoluteStartFrame": 3296
+        },
+        {
+          "id": "line_028",
+          "speaker": "side_char",
+          "text": "Söylemem gerekmedi. Fark ettin mi?",
+          "audioSrc": "audio/line_028.mp3",
+          "speechInFrames": 61,
+          "durationInFrames": 68,
+          "startFrame": 226,
+          "absoluteStartFrame": 3402
+        },
+        {
+          "id": "line_029",
+          "speaker": "protagonist",
+          "text": "Yeni fark ettim. Otuz gün sürdü.",
+          "audioSrc": "audio/line_029.mp3",
+          "speechInFrames": 70,
+          "durationInFrames": 77,
+          "startFrame": 294,
+          "absoluteStartFrame": 3470
+        }
+      ],
+      "sceneType": "VectorCharacterScene",
+      "environment": "night",
+      "characters": [
+        {
+          "name": "Kerem",
+          "skin": "#E8C4A2",
+          "hair": "#1F2937",
+          "shirt": "#8B5CF6",
+          "accent": "#FF5A5F",
+          "mood": "happy",
+          "glasses": true,
+          "offsetX": 0,
+          "scale": 1
+        }
+      ],
+      "speakerMap": {
+        "protagonist": 0
+      },
+      "caption": "kapıyı çalan tek kişi",
+      "breathFrames": 10,
+      "leadInFrames": 14,
+      "startFrame": 3176,
+      "durationInFrames": 381
+    },
+    {
+      "id": "sc_12",
+      "dayLabel": "GÜN 30 | 23:59",
+      "lines": [
+        {
+          "id": "line_030",
+          "speaker": "narrator",
+          "text": "Kerem kırk arkadaşını kaybetti. Bir tane kazandı.",
+          "sfx": "counter-pop.wav",
+          "audioSrc": "audio/line_030.mp3",
+          "speechInFrames": 100,
+          "durationInFrames": 107,
+          "startFrame": 14,
+          "absoluteStartFrame": 3571
+        },
+        {
+          "id": "line_031",
+          "speaker": "narrator",
+          "text": "Hangisinin daha kalabalık olduğunu bilmiyoruz.",
+          "audioSrc": "audio/line_031.mp3",
+          "speechInFrames": 79,
+          "durationInFrames": 86,
+          "startFrame": 121,
+          "absoluteStartFrame": 3678
+        }
+      ],
+      "sceneType": "DataReportScene",
+      "title": "Otuz Günün Sonu",
+      "subtitle": "Sayılar kapanıyor.",
+      "stats": [
+        {
+          "label": "Kaybedilen arkadaş",
+          "value": "40",
+          "tone": "accent"
+        },
+        {
+          "label": "Kalan arkadaş",
+          "value": "1",
+          "tone": "warning"
+        }
+      ],
+      "progress": {
+        "label": "Gerçek olan",
+        "percent": 100,
+        "tone": "positive"
+      },
+      "bullets": [],
+      "breathFrames": 10,
+      "leadInFrames": 14,
+      "startFrame": 3557,
+      "durationInFrames": 217
+    },
+    {
+      "id": "sc_13",
+      "minDurationInFrames": 90,
+      "dayLabel": "SORU",
+      "hideHud": true,
+      "lines": [
+        {
+          "id": "line_032",
+          "speaker": "narrator",
+          "text": "Sen bu şehirde kalır mıydın, yoksa ilk otobüse mi binerdin?",
+          "audioSrc": "audio/line_032.mp3",
+          "speechInFrames": 106,
+          "durationInFrames": 113,
+          "startFrame": 14,
+          "absoluteStartFrame": 3788
+        },
+        {
+          "id": "line_033",
+          "speaker": "narrator",
+          "text": "Cevabını yorumlara yaz: A ya da B.",
+          "audioSrc": "audio/line_033.mp3",
+          "speechInFrames": 77,
+          "durationInFrames": 84,
+          "startFrame": 127,
+          "absoluteStartFrame": 3901
+        }
+      ],
+      "sceneType": "ChapterCard",
+      "kicker": "SORU",
+      "title": "SEN KALIR MIYDIN?",
+      "subtitle": "A: Kalırdım.   B: İlk otobüse binerdim.",
+      "tone": "accent",
+      "breathFrames": 10,
+      "leadInFrames": 14,
+      "startFrame": 3774,
+      "durationInFrames": 221
+    }
+  ],
+  "totalDurationInFrames": 3995,
+  "builtAt": "2026-12-03T22:06:33.711Z",
+  "buildMode": "elevenlabs"
+}
