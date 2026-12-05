@@ -14,7 +14,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { z } from "zod";
-import { episodeSchema, themeIdSchema, type Episode } from "../src/types/episode";
+import { episodeSchema, themeIdSchema, youtubeSchema, type Episode } from "../src/types/episode";
 import {
   V2_LOCATIONS,
   checkVariety,
@@ -52,6 +52,7 @@ const reelSchema = z.object({
     counterWorseWhen: z.enum(["increases", "decreases"]).default("increases"),
   }),
   storyMemory: z.unknown().optional(),
+  youtube: youtubeSchema.optional(),
   /** V2 karakter kadrosu. */
   characters: z.array(storyCharacterSchema).default([]),
   scenes: z
@@ -442,6 +443,13 @@ const convert = (reel: Reel): Episode => {
     title: `${reel.meta.seriesName} #${reel.meta.episodeNumber} — ${reel.meta.title}`,
     slug: `${reel.meta.seriesName.toLowerCase().replace(/\s+/g, "-")}-${reel.meta.episodeNumber}`,
     fps: reel.meta.fps,
+    series: {
+      name: reel.meta.seriesName,
+      episodeNumber: reel.meta.episodeNumber,
+      episodeTitle: reel.meta.title,
+      recap: recapOf(reel.storyMemory),
+    },
+    ...(reel.youtube ? { youtube: reel.youtube } : {}),
     width: portrait ? 1080 : 1920,
     height: portrait ? 1920 : 1080,
     voiceModelId: process.env.ELEVENLABS_MODEL_ID ?? "eleven_v3",
@@ -488,6 +496,11 @@ const convert = (reel: Reel): Episode => {
     subtitles: { enabled: true, maxCharsPerChunk: 42 },
     scenes,
   });
+};
+
+const recapOf = (memory: unknown): string[] => {
+  const parsed = z.looseObject({ keyEventsSoFar: z.array(z.string()) }).safeParse(memory);
+  return parsed.success ? parsed.data.keyEventsSoFar : [];
 };
 
 /** Sohbet balonu hangi konuşmacıya ait: "me" anlatıcı, "other" sistem. */

@@ -42,6 +42,27 @@ const gallery = buildTemplateGallery();
 export const RemotionRoot: React.FC = () => {
   return (
     <>
+    {/* scripts/produce.ts: bölüm --props ile verilir, boyut ve süre ondan okunur */}
+    <Composition
+      id="Produce"
+      component={EpisodeComposition}
+      durationInFrames={totalDuration(episode)}
+      fps={episode.fps}
+      width={episode.width}
+      height={episode.height}
+      defaultProps={{ episode }}
+      calculateMetadata={({ props }) => {
+        const next = episodeSchema.parse(props.episode);
+        return {
+          durationInFrames: totalDuration(next),
+          fps: next.fps,
+          width: next.width,
+          height: next.height,
+          props: { episode: next },
+        };
+      }}
+    />
+
     <Composition
       id="Episode"
       component={EpisodeComposition}

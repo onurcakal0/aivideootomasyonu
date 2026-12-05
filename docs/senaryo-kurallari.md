@@ -58,3 +58,20 @@ Artifact `variant`: `handwritten_note`, `newspaper_clip`, `receipt_bill`,
 
 Telefon `uiStyle`: `chat`, `incoming_call`, `bank_app`, `news_breaking`,
 `notes_app`, `lockscreen`.
+
+## YouTube Shorts metadata alanı (senaryo prompt'una eklenecek blok)
+
+```text
+### YOUTUBE SHORTS METADATA ALANI (JSON KÖKÜNE EKLE)
+JSON çıktısının köküne mutlaka şu `youtube` objesini ekle:
+"youtube": {
+  "title": "Merak uyandıran, max 65 karakterlik Türkçe Shorts başlığı | SERİ ADI BÖLÜM X #Shorts",
+  "description": "İlk 2 satırda merak kancası + bölüm özeti.\n\nSen olsan ne yapardın? Yorumlara yaz!\n\n(Bu içerik özgün kurgudur.)\n#Shorts #HangiHikaye #AnimasyonHikaye #Gerilim",
+  "tags": ["hangi hikaye", "shorts hikaye", "animasyon hikaye", "ne olurdu", "kısa gerilim", "türkçe animasyon", "SERİ_ADI", "BÖLÜM_KONUSU"],
+  "pinnedComment": "İzleyiciyi doğrudan tartışmaya sokan keskin A/B yorum sorusu",
+  "categoryId": "24"
+}
+```
+
+`title` en fazla 100 karakter olmalı; aşarsa içe aktarma hata verir. Alan hiç
+yoksa yükleyici başlık, açıklama ve etiketleri kendisi üretir.

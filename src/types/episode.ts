@@ -608,6 +608,25 @@ export type Hud = z.infer<typeof hudSchema>;
  * Episode
  * ------------------------------------------------------------------ */
 
+/** YouTube Shorts yayın bilgisi (scripts/upload-youtube.ts). */
+export const youtubeSchema = z.object({
+  title: z.string().min(1).max(100),
+  description: z.string().max(5000),
+  tags: z.array(z.string()).default([]),
+  /** Videonun ilk yorumu. API yorumu sabitleyemez; sabitleme elle yapılır. */
+  pinnedComment: z.string().optional(),
+  categoryId: z.string().optional(),
+});
+export type YoutubeMeta = z.infer<typeof youtubeSchema>;
+
+export const seriesInfoSchema = z.object({
+  name: z.string(),
+  episodeNumber: z.number().int().positive(),
+  episodeTitle: z.string(),
+  /** storyMemory.keyEventsSoFar; açıklama üretiminde özet olarak kullanılır. */
+  recap: z.array(z.string()).default([]),
+});
+
 export const episodeSchema = z.object({
   title: z.string(),
   slug: z.string().default("episode"),
@@ -616,6 +635,8 @@ export const episodeSchema = z.object({
   height: z.number().int().positive().default(VIDEO_HEIGHT),
   /** Default ElevenLabs model for every speaker. */
   voiceModelId: z.string().optional(),
+  series: seriesInfoSchema.optional(),
+  youtube: youtubeSchema.optional(),
   /** Bölüm geneli ses ayarları. */
   voiceSettings: voiceSettingsSchema.optional(),
   speakers: z.array(speakerSchema).min(1),

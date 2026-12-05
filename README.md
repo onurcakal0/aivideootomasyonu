@@ -353,3 +353,46 @@ sayaç %94 → %89, opaklık 1.0 → 0.82, **57.2 saniye**.
 - Mekânlar: `Elevator`, `MarketAisle`, `HospitalRoom`, `ParkBench`, `Rooftop`, `InterrogationRoom`.
 - Senaryo biçimi ve çeşitlilik kuralları: `docs/senaryo-kurallari.md`.
 - Test kompozisyonu: `TemplateGallery` (`npm run gallery:render`).
+
+## YouTube Shorts yayını
+
+Bir kerelik kurulum:
+
+1. Google Cloud Console: yeni proje, **YouTube Data API v3** etkin.
+2. OAuth consent screen: Test users listesine kendi Gmail adresin.
+3. Credentials → OAuth client ID → **Desktop app**; JSON'u proje köküne `client_secret.json` adıyla koy.
+4. `npm run yt:auth`
+
+Her bölüm için senaryo JSON'unu `data/` içine kaydet, sonra:
+
+```bash
+npm run produce -- --episode data/bolum.story.json
+```
+
+```bash
+npm run yt:dry -- --episode data/bolum.story.json --video out/24-saat_ep4.mp4
+```
+
+```bash
+npm run produce:publish -- --episode data/bolum.story.json
+```
+
+| Komut | İş |
+| --- | --- |
+| `produce` | seslendirme (ElevenLabs kredisi harcar) + render → `out/{seri}_ep{no}.mp4` |
+| `produce -- --mock` | kredisiz, sessiz deneme → `..._mock.mp4` |
+| `produce:publish` | `produce` + YouTube yüklemesi |
+| `yt:upload` | hazır videoyu yükler (`--episode`, `--video`, `--privacy`, `--schedule`, `--force`) |
+| `yt:dry` | yüklemeden önizleme |
+| `yt:comment` | video gizliyken atılamayan ilk yorumları gönderir |
+
+`--episode` verilmezse `data/episode.json` kullanılır. `--schedule` saat dilimli
+ISO tarih ister: `2026-12-10T18:00:00+03:00`. Yüklenenler
+`data/upload-history.json` içine yazılır; aynı bölüm `--force` olmadan tekrar yüklenmez.
+
+YouTube sınırları:
+
+- API incelemesinden geçmemiş projeden yüklenen videolar **gizli kalacak şekilde kilitlenir**.
+- OAuth ekranı "Testing" durumundayken giriş 7 günde bir düşer (`npm run yt:auth` tekrar).
+- Gizli videoya yorum atılamaz. API yorumu sabitleyemez; sabitleme elle yapılır.
+- `client_secret.json`, `yt-tokens.json` ve `.env` git'e gitmez.

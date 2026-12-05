@@ -30,7 +30,13 @@
     "saat24b2:import": "tsx scripts/import-reel.ts data/24saat-ep2.story.json data/24saat-ep2.json",
     "saat24b2:mock": "tsx scripts/build-audio.ts --mock --in data/24saat-ep2.json",
     "saat24b2:generate": "tsx scripts/build-audio.ts --in data/24saat-ep2.json",
-    "saat24b2:render": "remotion render Saat24B2 out/24saat-ep2.mp4 --codec=h264 --crf=18"
+    "saat24b2:render": "remotion render Saat24B2 out/24saat-ep2.mp4 --codec=h264 --crf=18",
+    "yt:auth": "tsx scripts/yt-auth.ts",
+    "yt:dry": "tsx scripts/upload-youtube.ts --dry-run",
+    "yt:upload": "tsx scripts/upload-youtube.ts",
+    "yt:comment": "tsx scripts/upload-youtube.ts --comment-pending",
+    "produce": "tsx scripts/produce.ts",
+    "produce:publish": "tsx scripts/produce.ts --upload"
   },
   "dependencies": {
     "@remotion/cli": "4.0.548",
@@ -38,6 +44,7 @@
     "@remotion/shapes": "4.0.548",
     "@remotion/tailwind-v4": "4.0.548",
     "@remotion/zod-types": "4.0.548",
+    "googleapis": "191.0.0",
     "react": "19.0.0",
     "react-dom": "19.0.0",
     "remotion": "4.0.548",

@@ -5,3 +5,9 @@ public/audio/*.mp3
 !public/audio/.gitkeep
 .DS_Store
 public/audio/**/*.mp3
+
+# YouTube gizli dosyaları
+client_secret*.json
+yt-tokens.json
+# produce komutunun ara dosyaları
+data/produced/
